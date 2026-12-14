@@ -1,0 +1,80 @@
+{"id": "en-short-01", "lang": "en", "cat": "short", "text": "Sure, I can help with that."}
+{"id": "en-short-02", "lang": "en", "cat": "short", "text": "Your timer is done."}
+{"id": "en-short-03", "lang": "en", "cat": "short", "text": "I didn't catch that, sorry."}
+{"id": "en-short-04", "lang": "en", "cat": "short", "text": "Calling Mom now."}
+{"id": "en-short-05", "lang": "en", "cat": "short", "text": "The door is locked."}
+{"id": "en-short-06", "lang": "en", "cat": "short", "text": "Okay, playing some jazz."}
+{"id": "en-short-07", "lang": "en", "cat": "short", "text": "Good night, sleep well."}
+{"id": "en-medium-01", "lang": "en", "cat": "medium", "text": "Good morning! Your build finished successfully, and three new tasks are waiting in the review queue."}
+{"id": "en-medium-02", "lang": "en", "cat": "medium", "text": "It looks like rain this afternoon, so you might want to bring an umbrella."}
+{"id": "en-medium-03", "lang": "en", "cat": "medium", "text": "I've moved your dentist appointment to Thursday and sent a note to the office."}
+{"id": "en-medium-04", "lang": "en", "cat": "medium", "text": "The quarterly report is ready, but two charts still need their captions."}
+{"id": "en-medium-05", "lang": "en", "cat": "medium", "text": "Your package was delivered to the front porch about ten minutes ago."}
+{"id": "en-medium-06", "lang": "en", "cat": "medium", "text": "I found four restaurants nearby that are still open and take reservations."}
+{"id": "en-medium-07", "lang": "en", "cat": "medium", "text": "Battery is running low, so I've turned on power saving mode for you."}
+{"id": "en-medium-08", "lang": "en", "cat": "medium", "text": "Do you want me to read the summary now, or save it for later?"}
+{"id": "en-long-01", "lang": "en", "cat": "long", "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."}
+{"id": "en-long-02", "lang": "en", "cat": "long", "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."}
+{"id": "en-long-03", "lang": "en", "cat": "long", "text": "I compared the three apartment listings you saved, and the one near the park has the lowest rent, the shortest commute, and a landlord who answered within an hour."}
+{"id": "en-long-04", "lang": "en", "cat": "long", "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."}
+{"id": "en-long-05", "lang": "en", "cat": "long", "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."}
+{"id": "en-long-06", "lang": "en", "cat": "long", "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."}
+{"id": "en-long-07", "lang": "en", "cat": "long", "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."}
+{"id": "en-hard-01", "lang": "en", "cat": "hard", "text": "Your flight UA 857 departs at 6:45 a.m. on March 3rd from gate B12."}
+{"id": "en-hard-02", "lang": "en", "cat": "hard", "text": "The total comes to $1,249.99, including 8.5% sales tax."}
+{"id": "en-hard-03", "lang": "en", "cat": "hard", "text": "Please visit docs.example.com/v2/setup for the API key instructions."}
+{"id": "en-hard-04", "lang": "en", "cat": "hard", "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."}
+{"id": "en-hard-05", "lang": "en", "cat": "hard", "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."}
+{"id": "en-hard-06", "lang": "en", "cat": "hard", "text": "NASA and the ESA will livestream the launch on 12/14/2026 at 14:30 UTC."}
+{"id": "en-hard-07", "lang": "en", "cat": "hard", "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."}
+{"id": "en-hard-08", "lang": "en", "cat": "hard", "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."}
+{"id": "zh-short-01", "lang": "zh", "cat": "short", "text": "好的，马上处理。"}
+{"id": "zh-short-02", "lang": "zh", "cat": "short", "text": "闹钟已经关掉了。"}
+{"id": "zh-short-03", "lang": "zh", "cat": "short", "text": "抱歉，我没听清楚。"}
+{"id": "zh-short-04", "lang": "zh", "cat": "short", "text": "正在给妈妈打电话。"}
+{"id": "zh-short-05", "lang": "zh", "cat": "short", "text": "门已经锁好了。"}
+{"id": "zh-short-06", "lang": "zh", "cat": "short", "text": "晚安，祝你好梦。"}
+{"id": "zh-short-07", "lang": "zh", "cat": "short", "text": "收到，我记下了。"}
+{"id": "zh-medium-01", "lang": "zh", "cat": "medium", "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"}
+{"id": "zh-medium-02", "lang": "zh", "cat": "medium", "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"}
+{"id": "zh-medium-03", "lang": "zh", "cat": "medium", "text": "我已经把牙医的预约改到周四，并通知了诊所。"}
+{"id": "zh-medium-04", "lang": "zh", "cat": "medium", "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"}
+{"id": "zh-medium-05", "lang": "zh", "cat": "medium", "text": "你的快递十分钟前已经送到家门口了。"}
+{"id": "zh-medium-06", "lang": "zh", "cat": "medium", "text": "附近有四家餐厅还在营业，而且都可以预约座位。"}
+{"id": "zh-medium-07", "lang": "zh", "cat": "medium", "text": "电量有点低，我已经帮你打开了省电模式。"}
+{"id": "zh-medium-08", "lang": "zh", "cat": "medium", "text": "你想现在听摘要，还是先保存起来稍后再听？"}
+{"id": "zh-long-01", "lang": "zh", "cat": "long", "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"}
+{"id": "zh-long-02", "lang": "zh", "cat": "long", "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"}
+{"id": "zh-long-03", "lang": "zh", "cat": "long", "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"}
+{"id": "zh-long-04", "lang": "zh", "cat": "long", "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"}
+{"id": "zh-long-05", "lang": "zh", "cat": "long", "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"}
+{"id": "zh-long-06", "lang": "zh", "cat": "long", "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"}
+{"id": "zh-long-07", "lang": "zh", "cat": "long", "text": "我可以用三句话总结这篇文章，把它翻译成英文，或者帮你给作者起草一封简短的回信，你看需要哪一种？"}
+{"id": "zh-hard-01", "lang": "zh", "cat": "hard", "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"}
+{"id": "zh-hard-02", "lang": "zh", "cat": "hard", "text": "总金额是1249.99元，其中包含8.5%的税费。"}
+{"id": "zh-hard-03", "lang": "zh", "cat": "hard", "text": "会议定在2026年12月14日下午2点30分开始。"}
+{"id": "zh-hard-04", "lang": "zh", "cat": "hard", "text": "CPU温度达到了92°C，内存占用率是87%。"}
+{"id": "zh-hard-05", "lang": "zh", "cat": "hard", "text": "请拨打400-820-8820，然后按3转人工服务。"}
+{"id": "zh-hard-06", "lang": "zh", "cat": "hard", "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"}
+{"id": "zh-hard-07", "lang": "zh", "cat": "hard", "text": "今天的气温是零下5度到12度，空气质量指数为135。"}
+{"id": "zh-hard-08", "lang": "zh", "cat": "hard", "text": "这份文件一共有268页，第1到第35页是附录。"}
+{"id": "mix-01", "lang": "mix", "cat": "mix", "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"}
+{"id": "mix-02", "lang": "mix", "cat": "mix", "text": "明天早上的 stand-up meeting 改到十点了。"}
+{"id": "mix-03", "lang": "mix", "cat": "mix", "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"}
+{"id": "mix-04", "lang": "mix", "cat": "mix", "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"}
+{"id": "mix-05", "lang": "mix", "cat": "mix", "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"}
+{"id": "mix-06", "lang": "mix", "cat": "mix", "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"}
+{"id": "mix-07", "lang": "mix", "cat": "mix", "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"}
+{"id": "mix-08", "lang": "mix", "cat": "mix", "text": "Docker container 已经重启了，服务现在恢复正常。"}
+{"id": "mix-09", "lang": "mix", "cat": "mix", "text": "这周的 sprint 还剩三个 ticket 没有完成。"}
+{"id": "mix-10", "lang": "mix", "cat": "mix", "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"}
+{"id": "mix-11", "lang": "mix", "cat": "mix", "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"}
+{"id": "mix-12", "lang": "mix", "cat": "mix", "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"}
+{"id": "mix-13", "lang": "mix", "cat": "mix", "text": "Okay, 我已经把你的 playlist 换成 lo-fi 音乐了。"}
+{"id": "mix-14", "lang": "mix", "cat": "mix", "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"}
+{"id": "mix-15", "lang": "mix", "cat": "mix", "text": "我觉得这个 design 很 clean，但是 font size 有点小。"}
+{"id": "mix-16", "lang": "mix", "cat": "mix", "text": "下载完成了，文件保存在 Downloads 文件夹里。"}
+{"id": "mix-17", "lang": "mix", "cat": "mix", "text": "这个 project 的 repo 在 GitLab 上，branch 叫 feature-login。"}
+{"id": "mix-18", "lang": "mix", "cat": "mix", "text": "Zoom 会议的链接我已经发到群里了。"}
+{"id": "mix-19", "lang": "mix", "cat": "mix", "text": "今天 Bitcoin 的价格涨了百分之三。"}
+{"id": "mix-20", "lang": "mix", "cat": "mix", "text": "记得把 Wi-Fi 密码告诉新来的同事。"}

@@ -1,0 +1,19 @@
+[apple-simone-neural] cold first call 0.258 s
+       32.12 real         1.37 user         1.27 sys
+           288522240  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               27084  page reclaims
+                 261  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 122  voluntary context switches
+              288613  involuntary context switches
+         24276688263  instructions retired
+         10807126397  cycles elapsed
+           113099664  peak memory footprint

@@ -1,0 +1,28 @@
+[project]
+name = "ondevice-tts-eval"
+version = "0.1.0"
+description = "Benchmark harness: OmniVoice vs Kokoro-82M vs Apple system TTS on Apple Silicon"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "omnivoice==0.2.1",
+    "torch==2.8.0",
+    "torchaudio==2.8.0",
+    "kokoro-onnx==0.6.1",
+    "misaki[zh]",
+    "onnxruntime",
+    "funasr",
+    "zhconv",
+    "zhon",
+    "jiwer",
+    "soundfile",
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "psutil",
+    "s3prl>=0.4.18",
+    "cn2an>=0.5.24",
+]
+
+[tool.uv]
+package = false

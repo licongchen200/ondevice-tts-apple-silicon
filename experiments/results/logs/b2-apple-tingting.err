@@ -1,0 +1,19 @@
+[apple-tingting] cold first call 0.445 s
+        9.85 real         2.37 user         3.07 sys
+           294944768  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               25234  page reclaims
+                 271  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  63  voluntary context switches
+              611435  involuntary context switches
+         39659275819  instructions retired
+         22374443625  cycles elapsed
+           112788368  peak memory footprint

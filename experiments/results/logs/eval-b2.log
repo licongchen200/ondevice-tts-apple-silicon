@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/1260 [00:00<?, ?it/s]Loading weights:  20%|██        | 255/1260 [00:00<00:00, 2433.95it/s]Loading weights:  40%|███▉      | 499/1260 [00:00<00:00, 2398.64it/s]Loading weights:  59%|█████▊    | 739/1260 [00:00<00:00, 1717.11it/s]Loading weights:  74%|███████▎  | 928/1260 [00:00<00:00, 1460.32it/s]Loading weights:  86%|████████▋ | 1087/1260 [00:00<00:00, 1221.68it/s]Loading weights:  97%|█████████▋| 1220/1260 [00:00<00:00, 951.24it/s] Loading weights: 100%|██████████| 1260/1260 [00:01<00:00, 900.58it/s]
+funasr version: 1.4.29.
+[b2] apple-samantha: 30 to score (0 cached)
+[b2] apple-simone-neural: 30 to score (0 cached)
+[b2] apple-siri-nora: 30 to score (0 cached)
+[b2] apple-tingting: 50 to score (0 cached)
+[b2] kokoro-af_heart: 30 to score (0 cached)
+[b2] kokoro-zf_xiaoxiao-espeak: 50 to score (0 cached)
+[b2] kokoro-zf_xiaoxiao-misaki: 50 to score (0 cached)
+[b2] omnivoice-clone-16: 80 to score (0 cached)
+[b2] omnivoice-clone-32: 80 to score (0 cached)
+[b2] omnivoice-design-16: 80 to score (0 cached)
+[b2] omnivoice-design-32: 80 to score (0 cached)
+done

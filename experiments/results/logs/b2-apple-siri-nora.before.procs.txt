@@ -1,0 +1,10 @@
+   672 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+ 11328 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+ 66128 /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+ 17552 /System/Applications/VoiceMemos.app/Contents/PlugIns/VoiceMemosSettingsWidgetExtension.appex/Contents/MacOS/VoiceMemosSettingsWidgetExtension
+ 17472 /System/Applications/VoiceMemos.app/Contents/PlugIns/RecordWidgetExtension.appex/Contents/MacOS/RecordWidgetExtension
+306384 /Users/licong/git/projects/agent-hub/voice/.venv/bin/python
+  2992 /Users/licong/git/projects/agent-hub/voice/.venv/bin/python
+694752 /Users/licong/git/projects/agent-hub/voice/.venv/bin/python
+  8000 /Users/licong/git/projects/agent-hub/voice/.venv/bin/python
+ 56368 /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Contents/MacOS/localspeechrecognition

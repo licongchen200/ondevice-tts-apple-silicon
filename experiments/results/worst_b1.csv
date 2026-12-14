@@ -1,0 +1,56 @@
+system,id,lang,er,text,hyp
+kokoro-zf_xiaoxiao-espeak,b1-zh-00004696-00000015,zh,1.4444444444444444,这一下连母熊，都无法使得公熊安静下来了。,作 业 下 联 目 anchendude 都 无 法 发 y 的 供 inchddo 只 安 静 下 来 了
+kokoro-zf_xiaoxiao-espeak,b1-zh-00004845-00000050,zh,1.1666666666666667,穆帅签约又推迟曼联得先，向切尔西交赎金。,穆 斯 i 七 n 越 一 u 退 气 马 里 安 的 实 验 项 且 是 较 缩 紧
+kokoro-zf_xiaoxiao-espeak,b1-zh-00004917-00000076,zh,1.0555555555555556,军绿酒红暗黑深藏蓝色，系主导之下的深沉。,杰 里 基 欧 勇 格 安 叶 森 藏 兰 缩 写 阻 道 器 西 亚 的 森 层
+kokoro-zf_xiaoxiao-espeak,b1-zh-00004886-00000113,zh,1.0476190476190477,突然，屋外变得十分喧闹，随后，一大队人马涌了进来。,突 然 误 外 边 dassy 分 选 offno suill 易 大 队 而 骂 拥 了 进 来
+kokoro-zf_xiaoxiao-espeak,b1-zh-00004945-00000013,zh,1.0,小蚂蚁，你扛的这根毛儿，就是我脱下的胎毛呀。,小 梅 你 扛 得 足 跟 某 a uritosiy 我 吐 血 的 胎 毛 衣 啊
+ground-truth,b1-en-common_voice_en_19916471-common_voice_en_19916473,en,0.3333333333333333,"‘Coming, Sir,’ replied Sam, running upstairs.","""'Coming, sir,' replied Sam, running upstairs."
+kokoro-zf_xiaoxiao-misaki,b1-zh-00005068-00000022,zh,0.25,天山网讯墨玉县墨尔其乡帕特艾格勒村，有位农民收藏家。,天 山 网 讯 墨 玉 蟹 莫 尔 奇 香 帕 特 爱 格 勒 村 有 位 农 民 收 藏 价
+omnivoice-design-16,b1-en-common_voice_en_32697372-common_voice_en_32697370,en,0.2222222222222222,She was one of several driven onto the beach.,She was one of several driven on to the beach.
+omnivoice-clone-16,b1-zh-00005338-00000011,zh,0.21052631578947367,公司并未获取用户电话号码，这一个敏感信息。,乌 克 森 斯 并 未 获 取 用 户 电 话 号 码 这 一 个 敏 感 信 息
+ground-truth,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+omnivoice-clone-32,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+apple-samantha,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+omnivoice-clone-32,b1-en-common_voice_en_21538043-common_voice_en_21538045,en,0.2,Covedale is located about six miles west of downtown Cincinnati.,Cove Dale is located about six miles west of downtown Cincinnati.
+omnivoice-design-16,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+apple-simone-neural,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+apple-siri-nora,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+omnivoice-clone-16,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+kokoro-af_heart,b1-en-common_voice_en_19756059-common_voice_en_19756060,en,0.2,The website has since replaced the word 'hell' with 'heck'.,The website has since replaced the word hell with heck.
+kokoro-af_heart,b1-en-common_voice_en_18338543-common_voice_en_18338546,en,0.2,"The history of the eighteenth century is written, Ernest prompted.","The history of the 18th century is written, earnest prompted,"
+apple-siri-nora,b1-en-common_voice_en_32683120-common_voice_en_32683117,en,0.18181818181818182,The village is located on the right bank of the Bolshaya.,The village is located on the right bank of the Bal Shia.
+ground-truth,b1-zh-00004845-00000050,zh,0.16666666666666666,穆帅签约又推迟曼联得先，向切尔西交赎金。,穆 帅 签 约 又 推 辞 慢 良 得 先 向 切 尔 西 交 赎 金
+ground-truth,b1-zh-00004541-00000075,zh,0.16666666666666666,和人民日报七百一十八文稿，关于白菜帮子菜心论的表述。,和 人 民 日 报 七 百 一 十 八 文 搞 关 于 白 菜 班 子 蔡 新 论 的 表 述
+apple-tingting,b1-zh-00004693-00000030,zh,0.16666666666666666,哈哈哦，原来是鸟屎宫的老丈呀，失礼失礼呀。,哈 哈 哦 原 来 是 鸟 屎 工 的 老 丈 呀 是 礼 是 礼 呀
+apple-siri-nora,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,"There, the flood mark is 10 inches."
+kokoro-af_heart,b1-en-common_voice_en_21059484-common_voice_en_21059485,en,0.14285714285714285,As he stated; 'I have lost two sisters and you offer me twenty servants.,"As he stated, I have lost two sisters, and you offer me 20 servants."
+apple-siri-nora,b1-en-common_voice_en_21059484-common_voice_en_21059485,en,0.14285714285714285,As he stated; 'I have lost two sisters and you offer me twenty servants.,"As he stated, I have lost two sisters and you offer me 20 servants."
+kokoro-af_heart,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,There the flood mark is 10 inches.
+kokoro-zf_xiaoxiao-misaki,b1-zh-00005518-00000032,zh,0.14285714285714285,兄弟两玩鞭炮酿惨剧，哥哥炸伤手指弟弟炸伤眼睛。,兄 弟 俩 玩 鞭 炮 酿 惨 剧 咯 咯 炸 伤 手 指 弟 弟 炸 伤 眼 睛
+apple-simone-neural,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,There the flood mark is 10 inches.
+omnivoice-clone-32,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,There the flood mark is 10 inches.
+omnivoice-clone-16,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,There the flood mark is 10 inches.
+ground-truth,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,"There, the flood mark is 10 inches."
+apple-samantha,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,There the flood mark is 10 inches.
+omnivoice-design-16,b1-en-common_voice_en_541573-common_voice_en_541571,en,0.14285714285714285,There the flood mark is ten inches.,There the flood mark is 10 inches.
+omnivoice-clone-32,b1-zh-10004143-00000056,zh,0.13636363636363635,捆在一起就要把激励和约束机制联系起来，健全起来。,捆 在 一 起 就 要 把 激 励 和 约 束 机 制 来 健 全 起 来
+kokoro-zf_xiaoxiao-misaki,b1-zh-00004718-00000038,zh,0.13636363636363635,我正想与你较量较量，看看这林中乐士归谁所有，接招。,我 正 想 与 你 较 量 较 量 看 看 这 林 中 乐 视 归 谁 所 有 街 着
+kokoro-zf_xiaoxiao-misaki,b1-zh-00004541-00000075,zh,0.125,和人民日报七百一十八文稿，关于白菜帮子菜心论的表述。,和 人 民 日 报 七 百 一 十 八 文 稿 关 于 白 菜 梆 子 蔡 希 论 的 表 述
+apple-tingting,b1-zh-00005083-00000091,zh,0.125,他告诉我，台湾尚在生产番薯粉的粉厂，就他了解只剩两家。,他 告 诉 我 台 湾 上 在 生 产 番 薯 粉 的 粉 厂 就 他 了 解 之 胜 两 家
+omnivoice-design-16,b1-en-common_voice_en_24518104-common_voice_en_24518109,en,0.1111111111111111,"After the war, he ran his own barber's shop.",after the war he ran his own barber shop
+apple-samantha,b1-en-common_voice_en_37360566-common_voice_en_37360564,en,0.1111111111111111,The reservoir is also home to Bartley Sailing Club.,The reservoir is also home to Bargley Sailing Club.
+apple-samantha,b1-en-common_voice_en_26554168-common_voice_en_26554170,en,0.1111111111111111,"The tetrahydrate can exist in two structures, or polymorphs.","the tetrahedra can exist in two structures, or polymorphs."
+omnivoice-clone-16,b1-zh-00004693-00000030,zh,0.1111111111111111,哈哈哦，原来是鸟屎宫的老丈呀，失礼失礼呀。,哈 哈 哈 哦 原 来 是 鸟 屎 工 的 老 丈 呀 失 礼 失 礼 呀
+kokoro-zf_xiaoxiao-misaki,b1-zh-00110690-00000532,zh,0.1111111111111111,涮墩布拖地也是用洗完衣服，倒在桶里的水。,扇 墩 布 拖 地 也 是 用 洗 完 一 服 倒 在 桶 里 的 水
+omnivoice-clone-32,b1-en-common_voice_en_24518104-common_voice_en_24518109,en,0.1111111111111111,"After the war, he ran his own barber's shop.","After the war, he ran his own barber shop."
+apple-tingting,b1-zh-00004845-00000050,zh,0.1111111111111111,穆帅签约又推迟曼联得先，向切尔西交赎金。,穆 帅 签 约 又 推 迟 曼 联 的 仙 向 切 尔 西 交 赎 金
+apple-siri-nora,b1-en-common_voice_en_24518104-common_voice_en_24518109,en,0.1111111111111111,"After the war, he ran his own barber's shop.","After the war, he ran his own barber shop."
+apple-simone-neural,b1-en-common_voice_en_24518104-common_voice_en_24518109,en,0.1111111111111111,"After the war, he ran his own barber's shop.","After the war, he ran his own barber shop."
+omnivoice-clone-16,b1-zh-00005046-00000003,zh,0.10526315789473684,不但细皮嫩肉，雪白笋腿修长，笋肉也格外清甜。,不 但 细 皮 嫩 肉 雪 白 显 腿 修 长 省 肉 也 格 外 清 甜
+apple-simone-neural,b1-en-common_voice_en_18338543-common_voice_en_18338546,en,0.1,"The history of the eighteenth century is written, Ernest prompted.","The history of the 18th century is written, Ernest prompted."
+apple-samantha,b1-en-common_voice_en_18338543-common_voice_en_18338546,en,0.1,"The history of the eighteenth century is written, Ernest prompted.","The history of the 18th century is written, Ernest prompted."
+kokoro-af_heart,b1-en-common_voice_en_23804758-common_voice_en_23804761,en,0.09090909090909091,"Later, he expelled the Jews of Strassburg after a community debate.","Later, he expelled the Jews of Strasbourg after a community debate."
+omnivoice-design-16,b1-en-common_voice_en_23804758-common_voice_en_23804761,en,0.09090909090909091,"Later, he expelled the Jews of Strassburg after a community debate.","Later, he expelled the Jews of Strasbourg after a community debate."
+apple-simone-neural,b1-en-common_voice_en_23804758-common_voice_en_23804761,en,0.09090909090909091,"Later, he expelled the Jews of Strassburg after a community debate.","Later, he expelled the Jews of Strasbourg after a community debate."
+apple-tingting,b1-zh-00005068-00000022,zh,0.08333333333333333,天山网讯墨玉县墨尔其乡帕特艾格勒村，有位农民收藏家。,天 山 网 讯 墨 玉 县 莫 尔 齐 乡 帕 特 艾 格 勒 村 有 位 农 民 收 藏 家
+apple-tingting,b1-zh-00004541-00000075,zh,0.08333333333333333,和人民日报七百一十八文稿，关于白菜帮子菜心论的表述。,和 人 民 日 报 七 百 一 十 八 文 稿 关 于 白 菜 梆 子 菜 新 论 的 表 述

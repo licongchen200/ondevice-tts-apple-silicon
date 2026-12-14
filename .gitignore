@@ -1,0 +1,17 @@
+experiments/audio/
+.venv/
+__pycache__/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+.DS_Store
+experiments/results/raw/**/*.wav
+experiments/data/
+experiments/engines/apple_tts
+paper/*.synctex.gz
+experiments/refs/*.wav
+paper/*.xdv
+paper/
+agent-hub-pilot/voice-tts-comparison.html

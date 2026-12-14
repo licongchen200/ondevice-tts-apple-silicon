@@ -1,0 +1,20 @@
+{
+  "en": {
+    "audio": "refs/ref_en.wav",
+    "text": "We can describe the object's movement with a differential equation of second order.",
+    "source": "data/seedtts_testset/en/prompt_wavs/common_voice_en_18200641.wav",
+    "utmos": 4.394,
+    "duration_s": 4.83,
+    "candidates": 411,
+    "median_utmos_of_30": 3.573
+  },
+  "zh": {
+    "audio": "refs/ref_zh.wav",
+    "text": "报纸或收音机呀，我希望电视能更客观些。",
+    "source": "data/seedtts_testset/zh/prompt_wavs/00005321-00000097.wav",
+    "utmos": 3.721,
+    "duration_s": 4.36,
+    "candidates": 906,
+    "median_utmos_of_30": 2.719
+  }
+}

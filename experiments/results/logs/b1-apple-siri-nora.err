@@ -1,0 +1,19 @@
+[apple-siri-nora] cold first call 0.567 s
+       28.83 real         1.52 user         1.45 sys
+           288686080  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               27389  page reclaims
+                 261  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 110  voluntary context switches
+              304133  involuntary context switches
+         25084409271  instructions retired
+         12030506315  cycles elapsed
+           112837520  peak memory footprint

@@ -1,0 +1,57 @@
+{
+  "load_s": 0.2642161670009955,
+  "runs": [
+    {
+      "engine": "kokoro:af_heart:en-us",
+      "key": "en",
+      "first_s": 0.6156882089999272,
+      "warm_median_s": 0.6283397920014977,
+      "audio_s": 5.397333333333333,
+      "rtf_warm": 0.1164167104745858,
+      "wav": "/Users/licong/git/projects/agent-hub/voice/omnivoice-test/current_kokoro_en.wav",
+      "rss_mb": 747.454464
+    },
+    {
+      "engine": "kokoro:zf_xiaoxiao:cmn",
+      "key": "zh",
+      "first_s": 0.8540617079997901,
+      "warm_median_s": 0.6918089584978588,
+      "audio_s": 5.44,
+      "rtf_warm": 0.12717076442975345,
+      "wav": "/Users/licong/git/projects/agent-hub/voice/omnivoice-test/current_kokoro_zh.wav",
+      "rss_mb": 756.662272
+    },
+    {
+      "engine": "kokoro:zf_xiaoxiao:cmn",
+      "key": "mix",
+      "first_s": 0.8045665420067962,
+      "warm_median_s": 0.7884131455030001,
+      "audio_s": 6.592,
+      "rtf_warm": 0.1196015087231493,
+      "wav": "/Users/licong/git/projects/agent-hub/voice/omnivoice-test/current_kokoro_mix.wav",
+      "rss_mb": 875.462656
+    },
+    {
+      "engine": "macos-say:Tingting",
+      "key": "zh",
+      "first_s": 0.7807383749968722,
+      "warm_median_s": 0.7298428539979795,
+      "audio_s": 5.8192916666666665,
+      "rtf_warm": 0.12541781642920108,
+      "wav": "/Users/licong/git/projects/agent-hub/voice/omnivoice-test/current_macos-say_zh.wav",
+      "rss_mb": 881.836032
+    },
+    {
+      "engine": "macos-say:Tingting",
+      "key": "mix",
+      "first_s": 0.816821082997194,
+      "warm_median_s": 0.7858398539974587,
+      "audio_s": 6.052666666666667,
+      "rtf_warm": 0.1298336580015627,
+      "wav": "/Users/licong/git/projects/agent-hub/voice/omnivoice-test/current_macos-say_mix.wav",
+      "rss_mb": 882.573312
+    }
+  ],
+  "warmup_s": 0.44805254099628655,
+  "peak_rss_mb": 882.573312
+}

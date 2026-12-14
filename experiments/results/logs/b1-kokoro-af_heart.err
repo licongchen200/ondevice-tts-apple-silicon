@@ -1,0 +1,24 @@
+[kokoro-af_heart] load 0.30s first call 0.61s cold 0.98s
+[kokoro-af_heart] 20/100
+[kokoro-af_heart] 40/100
+[kokoro-af_heart] 60/100
+[kokoro-af_heart] 80/100
+[kokoro-af_heart] 100/100
+       48.63 real       409.82 user         0.82 sys
+           771964928  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               54832  page reclaims
+                1014  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 773  voluntary context switches
+               69364  involuntary context switches
+       6650300575046  instructions retired
+       1425557114584  cycles elapsed
+           737920464  peak memory footprint
