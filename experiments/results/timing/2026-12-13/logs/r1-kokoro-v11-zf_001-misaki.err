@@ -1,0 +1,25 @@
+[kokoro-v11-zf_001-misaki] load 0.85s first call 0.55s cold 1.45s
+Building prefix dict from the default dictionary ...
+Loading model from cache /var/folders/n3/p7dxnn7s203dgb8y65ctpwjr0000gn/T/jieba.cache
+Loading model cost 0.221 seconds.
+Prefix dict has been built successfully.
+[kokoro-v11-zf_001-misaki] 20/50
+[kokoro-v11-zf_001-misaki] 40/50
+      105.59 real       837.63 user         2.70 sys
+          1417527296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              100699  page reclaims
+                  13  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 113  voluntary context switches
+              499387  involuntary context switches
+      14983001672024  instructions retired
+       3327496486048  cycles elapsed
+          1383663584  peak memory footprint

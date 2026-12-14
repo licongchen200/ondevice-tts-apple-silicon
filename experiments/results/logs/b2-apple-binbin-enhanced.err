@@ -1,0 +1,19 @@
+[apple-binbin-enhanced] cold first call 0.433 s
+        9.55 real         2.02 user         2.53 sys
+           292831232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               22380  page reclaims
+                2881  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 181  voluntary context switches
+              562618  involuntary context switches
+         37358518738  instructions retired
+         18826770030  cycles elapsed
+           114443320  peak memory footprint

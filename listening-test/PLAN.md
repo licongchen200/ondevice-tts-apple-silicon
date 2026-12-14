@@ -1,5 +1,22 @@
 # Listening test plan
 
+## Status (2026-12-13): prepared, not yet run
+
+Tests A–C's naturalness part is built as a local blind page; no ratings have been collected yet.
+
+1. `experiments/.venv/bin/python -I listening-test/make_stimuli.py` builds `stimuli/` (603 clips from B2, loudness-normalised
+   to −23 LUFS, 24 kHz), `stimuli.js` (what the page loads: random ids only) and `key.json` (id → system; never loaded by the page).
+2. Open `listening-test/index.html` in a browser (double-click; no server). Each listener chooses English, Mandarin and/or
+   code-switched; every sentence is heard once, systems assigned by a Latin square with a random offset; two low anchors
+   (3.5 kHz low-pass) per test; 1–5 ACR ratings. Progress survives a reload. At the end the listener downloads
+   `ratings-<id>.json` (or `.csv`) and sends it back.
+3. Put the files in `listening-test/responses/` and run `python3 listening-test/mos.py`: screening, MOS per system and
+   language with two-level bootstrap CIs, `mos.json` and `paper/tables/mos.tex`.
+
+Not built yet: the transcription part of test C and the speaker-consistency test D; the human-recording high anchor (B2 has
+no human recordings). To run the test with remote listeners, the folder (page + `stimuli/` + `stimuli.js`, not `key.json`)
+must be hosted somewhere; the Apple-voice clips are licensed for non-commercial research review only.
+
 The paper's quality results rest on automatic proxies (ASR error rate, UTMOS). This test adds human judgements on
 the audio that is already generated (`experiments/results/raw/`), so no new synthesis is needed.
 

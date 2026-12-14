@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/1260 [00:00<?, ?it/s]Loading weights:  15%|█▍        | 183/1260 [00:00<00:00, 1595.69it/s]Loading weights:  27%|██▋       | 343/1260 [00:00<00:00, 1441.70it/s]Loading weights:  39%|███▊      | 488/1260 [00:00<00:00, 1119.44it/s]Loading weights:  48%|████▊     | 606/1260 [00:00<00:00, 901.65it/s] Loading weights:  56%|█████▌    | 703/1260 [00:00<00:00, 830.09it/s]Loading weights:  63%|██████▎   | 790/1260 [00:00<00:00, 740.43it/s]Loading weights:  69%|██████▉   | 867/1260 [00:00<00:00, 718.28it/s]Loading weights:  75%|███████▍  | 940/1260 [00:01<00:00, 661.58it/s]Loading weights:  80%|███████▉  | 1007/1260 [00:01<00:00, 575.24it/s]Loading weights:  86%|████████▌ | 1081/1260 [00:01<00:00, 613.39it/s]Loading weights:  91%|█████████ | 1145/1260 [00:01<00:00, 358.07it/s]Loading weights:  97%|█████████▋| 1218/1260 [00:01<00:00, 420.38it/s]Loading weights: 100%|██████████| 1260/1260 [00:01<00:00, 631.37it/s]
+funasr version: 1.4.29.
+[b2] apple-binbin-enhanced: 50 to score (0 cached)
+[b2] kokoro-v11-zf_001-misaki: 50 to score (0 cached)
+done
+Loading weights:   0%|          | 0/1260 [00:00<?, ?it/s]Loading weights:  21%|██▏       | 269/1260 [00:00<00:00, 2682.20it/s]Loading weights:  43%|████▎     | 538/1260 [00:00<00:00, 2539.73it/s]Loading weights:  63%|██████▎   | 793/1260 [00:00<00:00, 2309.48it/s]Loading weights:  81%|████████▏ | 1026/1260 [00:00<00:00, 2018.92it/s]Loading weights:  98%|█████████▊| 1233/1260 [00:00<00:00, 1938.90it/s]Loading weights: 100%|██████████| 1260/1260 [00:00<00:00, 2087.92it/s]
+funasr version: 1.4.29.
+[b1] apple-binbin-enhanced: 100 to score (0 cached)
+[b1] kokoro-v11-zf_001-misaki: 100 to score (0 cached)
+done

@@ -1,0 +1,4229 @@
+{
+ "c6190bc5": {
+  "system": "apple-samantha",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "9e4d9c18": {
+  "system": "apple-simone-neural",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "1167682a": {
+  "system": "apple-siri-nora",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "218de9ad": {
+  "system": "kokoro-af_heart",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "02e59cbf": {
+  "system": "omnivoice-design-16",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "8da3ee08": {
+  "system": "omnivoice-design-32",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "d2c6cf36": {
+  "system": "omnivoice-clone-16",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "9585abac": {
+  "system": "omnivoice-clone-32",
+  "item": "en-hard-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "The total comes to $1,249.99, including 8.5% sales tax."
+ },
+ "cc645d6a": {
+  "system": "apple-samantha",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "b8f17f6f": {
+  "system": "apple-simone-neural",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "6a932834": {
+  "system": "apple-siri-nora",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "120eb98b": {
+  "system": "kokoro-af_heart",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "572a623a": {
+  "system": "omnivoice-design-16",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "1cdb9ea0": {
+  "system": "omnivoice-design-32",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "3a8a77ff": {
+  "system": "omnivoice-clone-16",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "1ec91f6b": {
+  "system": "omnivoice-clone-32",
+  "item": "en-hard-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "Please visit docs.example.com/v2/setup for the API key instructions."
+ },
+ "03d7bad4": {
+  "system": "apple-samantha",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "b858e8ee": {
+  "system": "apple-simone-neural",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "30ddf942": {
+  "system": "apple-siri-nora",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "6b17bc36": {
+  "system": "kokoro-af_heart",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "35836691": {
+  "system": "omnivoice-design-16",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "89b06273": {
+  "system": "omnivoice-design-32",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "1d661906": {
+  "system": "omnivoice-clone-16",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "a86ee00e": {
+  "system": "omnivoice-clone-32",
+  "item": "en-hard-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Dr. Smith's office is at 221B Baker St., Suite 4, and opens at 9."
+ },
+ "f7ccaeec": {
+  "system": "apple-samantha",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "821fee90": {
+  "system": "apple-simone-neural",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "04a5ce53": {
+  "system": "apple-siri-nora",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "c8f7a7d2": {
+  "system": "kokoro-af_heart",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "0fe557e2": {
+  "system": "omnivoice-design-16",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "64037a96": {
+  "system": "omnivoice-design-32",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "f7999478": {
+  "system": "omnivoice-clone-16",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "4887fbd7": {
+  "system": "omnivoice-clone-32",
+  "item": "en-hard-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "The CPU temperature reached 92°C, and RAM usage is at 87%."
+ },
+ "c34edf31": {
+  "system": "apple-samantha",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "56f436ca": {
+  "system": "apple-simone-neural",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "ef8359d7": {
+  "system": "apple-siri-nora",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "c39d328b": {
+  "system": "kokoro-af_heart",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "42576914": {
+  "system": "omnivoice-design-16",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "8efe37fe": {
+  "system": "omnivoice-design-32",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "97975123": {
+  "system": "omnivoice-clone-16",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "287af461": {
+  "system": "omnivoice-clone-32",
+  "item": "en-hard-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Call me at 555-0142, extension 3, before 5 p.m. PST."
+ },
+ "011b15bb": {
+  "system": "apple-samantha",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "edf42128": {
+  "system": "apple-simone-neural",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "18dc7cac": {
+  "system": "apple-siri-nora",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "0259918e": {
+  "system": "kokoro-af_heart",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "d7db6825": {
+  "system": "omnivoice-design-16",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "7e89f13a": {
+  "system": "omnivoice-design-32",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "10e57fed": {
+  "system": "omnivoice-clone-16",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "515539ac": {
+  "system": "omnivoice-clone-32",
+  "item": "en-hard-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Version 3.12.1 fixed 47 bugs and improved startup time by 2.5x."
+ },
+ "16180006": {
+  "system": "apple-samantha",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "662fa803": {
+  "system": "apple-simone-neural",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "e23c96a8": {
+  "system": "apple-siri-nora",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "bbc9e601": {
+  "system": "kokoro-af_heart",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "e7b1eb14": {
+  "system": "omnivoice-design-16",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "14b3d604": {
+  "system": "omnivoice-design-32",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "6cd6a1b7": {
+  "system": "omnivoice-clone-16",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "cdc63bbc": {
+  "system": "omnivoice-clone-32",
+  "item": "en-long-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "While you were in the meeting, the deployment pipeline failed on the integration tests, so I paused the release and opened a ticket with the full error log attached for the platform team."
+ },
+ "ca124491": {
+  "system": "apple-samantha",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "f1f136eb": {
+  "system": "apple-simone-neural",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "32760c78": {
+  "system": "apple-siri-nora",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "22ec3359": {
+  "system": "kokoro-af_heart",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "89c4d37d": {
+  "system": "omnivoice-design-16",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "e8869255": {
+  "system": "omnivoice-design-32",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "cd7015c3": {
+  "system": "omnivoice-clone-16",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "fdd538ef": {
+  "system": "omnivoice-clone-32",
+  "item": "en-long-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Here is your afternoon: a design review at two, a quick call with the recruiting team at three thirty, and then nothing else until the dinner reservation you made for seven."
+ },
+ "6f509353": {
+  "system": "apple-samantha",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "d156576a": {
+  "system": "apple-simone-neural",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "0b21a464": {
+  "system": "apple-siri-nora",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "40521bff": {
+  "system": "kokoro-af_heart",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "75dc1a88": {
+  "system": "omnivoice-design-16",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "691ecfff": {
+  "system": "omnivoice-design-32",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "ac3319a5": {
+  "system": "omnivoice-clone-16",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "d8e81071": {
+  "system": "omnivoice-clone-32",
+  "item": "en-long-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The translation is done, but a few legal terms in the second section are ambiguous, so I'd recommend asking a native speaker to check them before you send the contract."
+ },
+ "d11e7d6f": {
+  "system": "apple-samantha",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "96885cb2": {
+  "system": "apple-simone-neural",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "3d1e01bf": {
+  "system": "apple-siri-nora",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "69721829": {
+  "system": "kokoro-af_heart",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "b371ee2f": {
+  "system": "omnivoice-design-16",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "62d56e2d": {
+  "system": "omnivoice-design-32",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "85a343e0": {
+  "system": "omnivoice-clone-16",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "90989177": {
+  "system": "omnivoice-clone-32",
+  "item": "en-long-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Traffic on the highway is heavy because of an accident near the bridge, so leaving now would get you there about twenty minutes late unless you take the river road instead."
+ },
+ "9f306398": {
+  "system": "apple-samantha",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "aa2caf8b": {
+  "system": "apple-simone-neural",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "e015d107": {
+  "system": "apple-siri-nora",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "5d289578": {
+  "system": "kokoro-af_heart",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "99a319e6": {
+  "system": "omnivoice-design-16",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "c9e194c0": {
+  "system": "omnivoice-design-32",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "43a2b60c": {
+  "system": "omnivoice-clone-16",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "9e82407e": {
+  "system": "omnivoice-clone-32",
+  "item": "en-long-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your daughter's school sent a reminder that the science fair projects are due next Friday, and parents are welcome to attend the exhibition in the gym that evening."
+ },
+ "79ae8d26": {
+  "system": "apple-samantha",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "bd0235a2": {
+  "system": "apple-simone-neural",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "ef6112ea": {
+  "system": "apple-siri-nora",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "5e3a4d42": {
+  "system": "kokoro-af_heart",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "7e94b977": {
+  "system": "omnivoice-design-16",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "c3b19dae": {
+  "system": "omnivoice-design-32",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "5a8f876c": {
+  "system": "omnivoice-clone-16",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "132d17e0": {
+  "system": "omnivoice-clone-32",
+  "item": "en-long-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "I can summarise the article in three sentences, translate it into Chinese, or draft a short reply to the author; just tell me which one you'd prefer."
+ },
+ "e4420b84": {
+  "system": "apple-samantha",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "16b6fc59": {
+  "system": "apple-simone-neural",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "1b5bc548": {
+  "system": "apple-siri-nora",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "f50156a1": {
+  "system": "kokoro-af_heart",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "896466fb": {
+  "system": "omnivoice-design-16",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "f7c16f42": {
+  "system": "omnivoice-design-32",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "7407d270": {
+  "system": "omnivoice-clone-16",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "d53a69ed": {
+  "system": "omnivoice-clone-32",
+  "item": "en-medium-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "It looks like rain this afternoon, so you might want to bring an umbrella."
+ },
+ "2f6beff1": {
+  "system": "apple-samantha",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "ba2c0143": {
+  "system": "apple-simone-neural",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "f9228867": {
+  "system": "apple-siri-nora",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "7602fb19": {
+  "system": "kokoro-af_heart",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "3b30a770": {
+  "system": "omnivoice-design-16",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "ab449ed7": {
+  "system": "omnivoice-design-32",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "17a7c2e7": {
+  "system": "omnivoice-clone-16",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "144cc849": {
+  "system": "omnivoice-clone-32",
+  "item": "en-medium-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I've moved your dentist appointment to Thursday and sent a note to the office."
+ },
+ "499ef8d7": {
+  "system": "apple-samantha",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "14160270": {
+  "system": "apple-simone-neural",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "25753979": {
+  "system": "apple-siri-nora",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "2fa429b2": {
+  "system": "kokoro-af_heart",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "32228ef9": {
+  "system": "omnivoice-design-16",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "56813c02": {
+  "system": "omnivoice-design-32",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "1998bf17": {
+  "system": "omnivoice-clone-16",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "9c739372": {
+  "system": "omnivoice-clone-32",
+  "item": "en-medium-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "The quarterly report is ready, but two charts still need their captions."
+ },
+ "fe1064ba": {
+  "system": "apple-samantha",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "b35bd727": {
+  "system": "apple-simone-neural",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "1249ad55": {
+  "system": "apple-siri-nora",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "a1f5786c": {
+  "system": "kokoro-af_heart",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "b3b0752f": {
+  "system": "omnivoice-design-16",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "1ac96e0e": {
+  "system": "omnivoice-design-32",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "b195dedf": {
+  "system": "omnivoice-clone-16",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "736e1730": {
+  "system": "omnivoice-clone-32",
+  "item": "en-medium-05",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your package was delivered to the front porch about ten minutes ago."
+ },
+ "6e0920e3": {
+  "system": "apple-samantha",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "9493d7cd": {
+  "system": "apple-simone-neural",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "e92e78f9": {
+  "system": "apple-siri-nora",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "d3ceb32b": {
+  "system": "kokoro-af_heart",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "177d3f95": {
+  "system": "omnivoice-design-16",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "818b5b5c": {
+  "system": "omnivoice-design-32",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "008eac08": {
+  "system": "omnivoice-clone-16",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "b1d327ac": {
+  "system": "omnivoice-clone-32",
+  "item": "en-medium-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Battery is running low, so I've turned on power saving mode for you."
+ },
+ "9d916044": {
+  "system": "apple-samantha",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "f17a5248": {
+  "system": "apple-simone-neural",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "6036c695": {
+  "system": "apple-siri-nora",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "a26e741a": {
+  "system": "kokoro-af_heart",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "ca5150de": {
+  "system": "omnivoice-design-16",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "cf3674db": {
+  "system": "omnivoice-design-32",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "1fc7a49a": {
+  "system": "omnivoice-clone-16",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "df9b891a": {
+  "system": "omnivoice-clone-32",
+  "item": "en-medium-08",
+  "lang": "en",
+  "anchor": false,
+  "text": "Do you want me to read the summary now, or save it for later?"
+ },
+ "c381f38f": {
+  "system": "apple-samantha",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "8c23d0a2": {
+  "system": "apple-simone-neural",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "ad38c4c1": {
+  "system": "apple-siri-nora",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "6b7c3a8e": {
+  "system": "kokoro-af_heart",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "3c2c397c": {
+  "system": "omnivoice-design-16",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "81708e01": {
+  "system": "omnivoice-design-32",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "16631b54": {
+  "system": "omnivoice-clone-16",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "cfcd5464": {
+  "system": "omnivoice-clone-32",
+  "item": "en-short-01",
+  "lang": "en",
+  "anchor": false,
+  "text": "Sure, I can help with that."
+ },
+ "2da542e4": {
+  "system": "apple-samantha",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "b8de019a": {
+  "system": "apple-simone-neural",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "b8ce1320": {
+  "system": "apple-siri-nora",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "22631e5d": {
+  "system": "kokoro-af_heart",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "3a9a043c": {
+  "system": "omnivoice-design-16",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "a29dae58": {
+  "system": "omnivoice-design-32",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "190ef6ca": {
+  "system": "omnivoice-clone-16",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "eb10b3cc": {
+  "system": "omnivoice-clone-32",
+  "item": "en-short-02",
+  "lang": "en",
+  "anchor": false,
+  "text": "Your timer is done."
+ },
+ "d95aaf60": {
+  "system": "apple-samantha",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "9a707b11": {
+  "system": "apple-simone-neural",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "99d3352c": {
+  "system": "apple-siri-nora",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "6fb93341": {
+  "system": "kokoro-af_heart",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "ea7e937e": {
+  "system": "omnivoice-design-16",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "bce6961b": {
+  "system": "omnivoice-design-32",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "72aeaaa7": {
+  "system": "omnivoice-clone-16",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "b1d12c45": {
+  "system": "omnivoice-clone-32",
+  "item": "en-short-03",
+  "lang": "en",
+  "anchor": false,
+  "text": "I didn't catch that, sorry."
+ },
+ "027d1865": {
+  "system": "apple-samantha",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "bb42c5d7": {
+  "system": "apple-simone-neural",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "4cd45622": {
+  "system": "apple-siri-nora",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "e6f1c52b": {
+  "system": "kokoro-af_heart",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "da534ec3": {
+  "system": "omnivoice-design-16",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "ef74e52c": {
+  "system": "omnivoice-design-32",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "6dcb772f": {
+  "system": "omnivoice-clone-16",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "be41716c": {
+  "system": "omnivoice-clone-32",
+  "item": "en-short-04",
+  "lang": "en",
+  "anchor": false,
+  "text": "Calling Mom now."
+ },
+ "cdf269a7": {
+  "system": "apple-samantha",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "1fc1852b": {
+  "system": "apple-simone-neural",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "f8ba99b9": {
+  "system": "apple-siri-nora",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "e6e0767a": {
+  "system": "kokoro-af_heart",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "6b135a88": {
+  "system": "omnivoice-design-16",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "1806710f": {
+  "system": "omnivoice-design-32",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "e31efb08": {
+  "system": "omnivoice-clone-16",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "5d60c908": {
+  "system": "omnivoice-clone-32",
+  "item": "en-short-06",
+  "lang": "en",
+  "anchor": false,
+  "text": "Okay, playing some jazz."
+ },
+ "af5fe513": {
+  "system": "apple-samantha",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "c8fbcb72": {
+  "system": "apple-simone-neural",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "de37e0b2": {
+  "system": "apple-siri-nora",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "ba91bb3f": {
+  "system": "kokoro-af_heart",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "bcdad8a5": {
+  "system": "omnivoice-design-16",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "6f5d8674": {
+  "system": "omnivoice-design-32",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "3c31447e": {
+  "system": "omnivoice-clone-16",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "ba58b046": {
+  "system": "omnivoice-clone-32",
+  "item": "en-short-07",
+  "lang": "en",
+  "anchor": false,
+  "text": "Good night, sleep well."
+ },
+ "e22014de": {
+  "system": "low-anchor",
+  "source_system": "apple-samantha",
+  "item": "en-short-05",
+  "lang": "en",
+  "anchor": true,
+  "text": "The door is locked."
+ },
+ "5553ba0e": {
+  "system": "low-anchor",
+  "source_system": "apple-samantha",
+  "item": "en-medium-06",
+  "lang": "en",
+  "anchor": true,
+  "text": "I found four restaurants nearby that are still open and take reservations."
+ },
+ "1f6e9543": {
+  "system": "apple-tingting",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "1c0eecb1": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "2b6f27a9": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "5ecbff61": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "437603ae": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "fd6ae5ee": {
+  "system": "omnivoice-design-16",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "8fc11dbd": {
+  "system": "omnivoice-design-32",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "ca2e89b1": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "a22959b9": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-hard-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的航班将于3月3日早上6:45从B12登机口起飞。"
+ },
+ "5556cd68": {
+  "system": "apple-tingting",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "20269b83": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "3b84d05d": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "162ded8d": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "534f1368": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "6f1f156b": {
+  "system": "omnivoice-design-16",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "e9bc225f": {
+  "system": "omnivoice-design-32",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "18258f9e": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "28fc6a83": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-hard-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "总金额是1249.99元，其中包含8.5%的税费。"
+ },
+ "cc8cec18": {
+  "system": "apple-tingting",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "a1eaa584": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "eed5e6be": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "ede37279": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "ea9c0394": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "805077d8": {
+  "system": "omnivoice-design-16",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "d80afd9f": {
+  "system": "omnivoice-design-32",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "02bc150f": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "dac61d85": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-hard-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "会议定在2026年12月14日下午2点30分开始。"
+ },
+ "f0eb1068": {
+  "system": "apple-tingting",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "7817635e": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "8a3fcb54": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "cc6fa09b": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "30af2f7d": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "19d77955": {
+  "system": "omnivoice-design-16",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "76011c21": {
+  "system": "omnivoice-design-32",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "1774b088": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "4651bb7d": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-hard-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "CPU温度达到了92°C，内存占用率是87%。"
+ },
+ "cc449dac": {
+  "system": "apple-tingting",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "6836e795": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "5bae9913": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "372f667b": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "7afd03e5": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "b93e51d9": {
+  "system": "omnivoice-design-16",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "80664b91": {
+  "system": "omnivoice-design-32",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "0b39434c": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "0167ce27": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-hard-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "新版本3.12.1修复了47个问题，启动速度提升了2.5倍。"
+ },
+ "277d44e0": {
+  "system": "apple-tingting",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "7c8f55e1": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "3eb0e588": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "6575d8d7": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "0246a654": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "713133ed": {
+  "system": "omnivoice-design-16",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "146189dc": {
+  "system": "omnivoice-design-32",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "f937790a": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "5902b12f": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-hard-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天的气温是零下5度到12度，空气质量指数为135。"
+ },
+ "a28f00da": {
+  "system": "apple-tingting",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "d21ac598": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "481e09e3": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "2d3d7a29": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "141cd7e0": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "3e1ff400": {
+  "system": "omnivoice-design-16",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "9a9b6de2": {
+  "system": "omnivoice-design-32",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "22522d27": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "49ab3246": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-hard-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "这份文件一共有268页，第1到第35页是附录。"
+ },
+ "83469fae": {
+  "system": "apple-tingting",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "c556045f": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "133eda19": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "17c28732": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "fbe1f62a": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "13d1f2f0": {
+  "system": "omnivoice-design-16",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "2042608b": {
+  "system": "omnivoice-design-32",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "1af483a0": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "ab732bc2": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-long-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你开会的时候，部署流程在集成测试阶段失败了，所以我暂停了发布，并且给平台团队提交了一个附带完整错误日志的工单。"
+ },
+ "4062e8f3": {
+  "system": "apple-tingting",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "d1b3cb40": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "b34cae11": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "3090c165": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "df70077b": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "fbff754d": {
+  "system": "omnivoice-design-16",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "777fd25d": {
+  "system": "omnivoice-design-32",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "a1f916a4": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "0a53feb4": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-long-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的安排是这样的：两点有一个设计评审，三点半和招聘团队简单通个电话，之后一直到晚上七点的晚餐预约之前都没有别的事情。"
+ },
+ "5e228642": {
+  "system": "apple-tingting",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "b598eadc": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "f70fffb2": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "820682d5": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "ed3f0266": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "02545ca4": {
+  "system": "omnivoice-design-16",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "fc5d7830": {
+  "system": "omnivoice-design-32",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "efb580ff": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "dac12747": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-long-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我比较了你收藏的三套公寓，靠近公园的那一套租金最低、通勤时间最短，而且房东一个小时之内就回复了消息。"
+ },
+ "914c977c": {
+  "system": "apple-tingting",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "e892b05a": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "1dda7d8d": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "1a8589d7": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "38d1a4e8": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "4d65d886": {
+  "system": "omnivoice-design-16",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "2617334d": {
+  "system": "omnivoice-design-32",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "2f4ea0f3": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "97063b55": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-long-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "翻译已经完成了，但是第二部分有几个法律术语含义不太明确，建议你在发送合同之前请母语人士再检查一遍。"
+ },
+ "7f5815f4": {
+  "system": "apple-tingting",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "fb208858": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "8f2eed1e": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "ab818adf": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "ce2d10ba": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "116fa64e": {
+  "system": "omnivoice-design-16",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "68f949b1": {
+  "system": "omnivoice-design-32",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "33284ea2": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "43be8256": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-long-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "高速公路上因为桥附近发生了事故，现在非常拥堵，如果现在出发大概会迟到二十分钟，除非你改走沿河的那条路。"
+ },
+ "243e4606": {
+  "system": "apple-tingting",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "161e51d8": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "26c535c0": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "0e2e2ef6": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "8535b4da": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "995297df": {
+  "system": "omnivoice-design-16",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "81c704c9": {
+  "system": "omnivoice-design-32",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "7b924803": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "12757442": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-long-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "孩子的学校发来提醒，科学展览的作品需要在下周五之前提交，当天晚上欢迎家长到体育馆参观展览。"
+ },
+ "6f0fa4e6": {
+  "system": "apple-tingting",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "3af83cf0": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "1b5f66f2": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "a3ec3afb": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "c46e614c": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "3f2e4492": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "b073c00e": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "8faece96": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "17aa8d23": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "下午的会议改到明天上午，请提前准备好项目进度报告。"
+ },
+ "c0dc8736": {
+  "system": "apple-tingting",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "b15f500d": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "61bf2618": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "250e1f98": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "6768ea97": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "94f69f68": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "2295ee7d": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "53d63889": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "0a470027": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "今天下午可能会下雨，出门的时候记得带上雨伞。"
+ },
+ "f105ed84": {
+  "system": "apple-tingting",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "e74ed1a8": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "2ba51828": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "bf281ae2": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "e003a7b4": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "9f30626a": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "01cc7f9b": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "2c02f656": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "4fca67e7": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-03",
+  "lang": "zh",
+  "anchor": false,
+  "text": "我已经把牙医的预约改到周四，并通知了诊所。"
+ },
+ "9b9216ae": {
+  "system": "apple-tingting",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "e52b53ae": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "57b58022": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "6fc10845": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "eea22b96": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "0c60f013": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "a21c4e08": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "497ccfa3": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "1d0c9832": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "季度报告已经准备好了，不过还有两张图表缺少说明文字。"
+ },
+ "dbe3e074": {
+  "system": "apple-tingting",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "f86b0d38": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "276b9886": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "29e352c9": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "8902becf": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "4aaf1e28": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "e4070e08": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "d57aca81": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "b547fbba": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你的快递十分钟前已经送到家门口了。"
+ },
+ "2b33f10d": {
+  "system": "apple-tingting",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "b295c634": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "6096016b": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "cf3c1e8b": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "c9cbbe89": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "56fc721b": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "85bb4a43": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "6e42722d": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "c10df7d2": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "附近有四家餐厅还在营业，而且都可以预约座位。"
+ },
+ "cff3d0d8": {
+  "system": "apple-tingting",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "fa02a823": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "ccc68f1c": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "b97347a3": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "7ce51eac": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "8530d6cc": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "d670d679": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "0b236ddc": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "afaa800b": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "电量有点低，我已经帮你打开了省电模式。"
+ },
+ "2ceac819": {
+  "system": "apple-tingting",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "40ef973a": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "ab0278a4": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "8b77904c": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "19df98ea": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "1b9408eb": {
+  "system": "omnivoice-design-16",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "ca849f42": {
+  "system": "omnivoice-design-32",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "42be23b2": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "adf1bb5d": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-medium-08",
+  "lang": "zh",
+  "anchor": false,
+  "text": "你想现在听摘要，还是先保存起来稍后再听？"
+ },
+ "c18add5a": {
+  "system": "apple-tingting",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "95062de6": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "653f0ac0": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "6b80c874": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "2fe58a51": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "9a4e12e8": {
+  "system": "omnivoice-design-16",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "cb178cac": {
+  "system": "omnivoice-design-32",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "613a5a27": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "1c2cb425": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-short-01",
+  "lang": "zh",
+  "anchor": false,
+  "text": "好的，马上处理。"
+ },
+ "dc1d9e0f": {
+  "system": "apple-tingting",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "1ab72427": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "d26988c0": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "c95de0e0": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "18fa5ce9": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "a8e87e7f": {
+  "system": "omnivoice-design-16",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "46d082c5": {
+  "system": "omnivoice-design-32",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "1906416b": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "bd815b52": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-short-02",
+  "lang": "zh",
+  "anchor": false,
+  "text": "闹钟已经关掉了。"
+ },
+ "433bc08a": {
+  "system": "apple-tingting",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "ec6c9766": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "20e8406a": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "7dc905aa": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "8e34430d": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "d96aafa5": {
+  "system": "omnivoice-design-16",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "4fa2fea7": {
+  "system": "omnivoice-design-32",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "df89af8d": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "85231773": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-short-04",
+  "lang": "zh",
+  "anchor": false,
+  "text": "正在给妈妈打电话。"
+ },
+ "766d1297": {
+  "system": "apple-tingting",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "61a5b05e": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "725ad48f": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "0404c4a0": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "607129c8": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "aeaa4e69": {
+  "system": "omnivoice-design-16",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "ed66ba69": {
+  "system": "omnivoice-design-32",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "89c9205c": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "38fe34d1": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-short-05",
+  "lang": "zh",
+  "anchor": false,
+  "text": "门已经锁好了。"
+ },
+ "39adcaca": {
+  "system": "apple-tingting",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "455d8c72": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "06a745a4": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "f1c4759e": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "8e55970a": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "a649ad9a": {
+  "system": "omnivoice-design-16",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "58a959ed": {
+  "system": "omnivoice-design-32",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "33a6af84": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "b0e89373": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-short-06",
+  "lang": "zh",
+  "anchor": false,
+  "text": "晚安，祝你好梦。"
+ },
+ "e2cc94b6": {
+  "system": "apple-tingting",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "e09e8147": {
+  "system": "apple-binbin-enhanced",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "602024f4": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "af704321": {
+  "system": "kokoro-zf_xiaoxiao-misaki",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "0a182f99": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "27c6f1b6": {
+  "system": "omnivoice-design-16",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "8c42a4a3": {
+  "system": "omnivoice-design-32",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "a31cb0b7": {
+  "system": "omnivoice-clone-16",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "cba4a206": {
+  "system": "omnivoice-clone-32",
+  "item": "zh-short-07",
+  "lang": "zh",
+  "anchor": false,
+  "text": "收到，我记下了。"
+ },
+ "0a828b29": {
+  "system": "low-anchor",
+  "source_system": "apple-binbin-enhanced",
+  "item": "zh-long-07",
+  "lang": "zh",
+  "anchor": true,
+  "text": "我可以用三句话总结这篇文章，把它翻译成英文，或者帮你给作者起草一封简短的回信，你看需要哪一种？"
+ },
+ "a07932b3": {
+  "system": "low-anchor",
+  "source_system": "omnivoice-clone-16",
+  "item": "zh-short-03",
+  "lang": "zh",
+  "anchor": true,
+  "text": "抱歉，我没听清楚。"
+ },
+ "5b35f8de": {
+  "system": "apple-tingting",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "02318313": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "70b1095c": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "da1649b7": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "feb47552": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "33afb7c1": {
+  "system": "omnivoice-design-16",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "72aec70c": {
+  "system": "omnivoice-design-32",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "4755b2aa": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "6d894487": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-01",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我刚把 pull request 提交到 GitHub 了，你有空的时候帮我 review 一下。"
+ },
+ "61437cda": {
+  "system": "apple-tingting",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "8260ef38": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "677d6b83": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "8a1c90cb": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "da2db6ae": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "b6afead6": {
+  "system": "omnivoice-design-16",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "95015907": {
+  "system": "omnivoice-design-32",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "6dc8af70": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "8f124e2f": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-02",
+  "lang": "mix",
+  "anchor": false,
+  "text": "明天早上的 stand-up meeting 改到十点了。"
+ },
+ "2b34b4e7": {
+  "system": "apple-tingting",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "21137761": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "6012cc6e": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "35f89f72": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "cec5018b": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "b965c818": {
+  "system": "omnivoice-design-16",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "ee949dcb": {
+  "system": "omnivoice-design-32",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "b2fe9a93": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "843e9ff2": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-03",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 bug 只在 Safari 浏览器里出现，Chrome 上没有问题。"
+ },
+ "fe5612ee": {
+  "system": "apple-tingting",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "9768edb8": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "3a18051c": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "0fd2c563": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "82d37c6f": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "5da854a1": {
+  "system": "omnivoice-design-16",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "01f0056e": {
+  "system": "omnivoice-design-32",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "7291973d": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "bf57c221": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-04",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我已经把 PPT 发到你的邮箱了，记得在 deadline 之前确认。"
+ },
+ "85e6ec38": {
+  "system": "apple-tingting",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "309960e1": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "8588e7d1": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "9bf49d37": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "11f564c4": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "e9f8c58a": {
+  "system": "omnivoice-design-16",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "6a3e22f1": {
+  "system": "omnivoice-design-32",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "495d902c": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "689285eb": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-05",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 iPhone 电量只剩百分之十五了，要不要打开低电量模式？"
+ },
+ "32c5f8b1": {
+  "system": "apple-tingting",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "d4a79d26": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "b69c5f1c": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "95f051b2": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "aa789367": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "64294ee7": {
+  "system": "omnivoice-design-16",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "b973f676": {
+  "system": "omnivoice-design-32",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "48a04e37": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "7a5a68da": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-06",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天的 keynote 里，Apple 发布了新的 MacBook Pro。"
+ },
+ "050f918c": {
+  "system": "apple-tingting",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "d1069609": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "609ab3ef": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "722927cd": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "38e7f5fd": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "37beae5e": {
+  "system": "omnivoice-design-16",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "84b69030": {
+  "system": "omnivoice-design-32",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "c4ac9e34": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "47be1f67": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-07",
+  "lang": "mix",
+  "anchor": false,
+  "text": "请把 API key 放在环境变量里，不要直接写进 code 里面。"
+ },
+ "d6a403dc": {
+  "system": "apple-tingting",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "9ffdb519": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "33df756f": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "66945745": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "cf9b5826": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "0fb651e9": {
+  "system": "omnivoice-design-16",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "fcc549cb": {
+  "system": "omnivoice-design-32",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "68c7833a": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "62cf7566": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-08",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Docker container 已经重启了，服务现在恢复正常。"
+ },
+ "34979614": {
+  "system": "apple-tingting",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "f37e9a1a": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "62bb65a1": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "05c5b4bc": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "c4e62137": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "bb74f245": {
+  "system": "omnivoice-design-16",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "a795c278": {
+  "system": "omnivoice-design-32",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "9023dd26": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "038c0f9b": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-09",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这周的 sprint 还剩三个 ticket 没有完成。"
+ },
+ "74b353d3": {
+  "system": "apple-tingting",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "312903ed": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "aab42cf5": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "0fe43bcc": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "2a9d3304": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "134f42cc": {
+  "system": "omnivoice-design-16",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "d5bd5a6d": {
+  "system": "omnivoice-design-32",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "a8331cb3": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "96cafaa4": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-10",
+  "lang": "mix",
+  "anchor": false,
+  "text": "帮我在 Google Calendar 上加一个 reminder，下午三点开会。"
+ },
+ "9ff1af1b": {
+  "system": "apple-tingting",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "0e80a409": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "f8296e46": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "898361f2": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "a6ee97a1": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "0bcf50e0": {
+  "system": "omnivoice-design-16",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "a1f6acb0": {
+  "system": "omnivoice-design-32",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "6d7316d7": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "fd9cb167": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-11",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我们用的是 Python 3.12，还有 PyTorch 2.8。"
+ },
+ "4e1ad519": {
+  "system": "apple-tingting",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "4fb420af": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "58bcc89d": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "e41f7147": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "908404e8": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "3dbd7402": {
+  "system": "omnivoice-design-16",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "5e07b9a6": {
+  "system": "omnivoice-design-32",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "d581fb8c": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "65fb15e1": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-12",
+  "lang": "mix",
+  "anchor": false,
+  "text": "这个 feature 下周一 release，QA 团队正在做最后的 testing。"
+ },
+ "1e1b548a": {
+  "system": "apple-tingting",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "cd5b542c": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "77bf16e5": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "7c24e3b9": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "ada42332": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "5f0f306b": {
+  "system": "omnivoice-design-16",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "25ff8bef": {
+  "system": "omnivoice-design-32",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "7eaccd28": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "fe928051": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-14",
+  "lang": "mix",
+  "anchor": false,
+  "text": "你的 Uber 司机还有两分钟到，车牌是一辆白色的 Tesla。"
+ },
+ "1ae6f640": {
+  "system": "apple-tingting",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "bd3e0105": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "44f1e23d": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "898c6bc7": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "42258864": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "b2b04872": {
+  "system": "omnivoice-design-16",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "1a455f8b": {
+  "system": "omnivoice-design-32",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "cd2eb397": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "d4718c65": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-15",
+  "lang": "mix",
+  "anchor": false,
+  "text": "我觉得这个 design 很 clean，但是 font size 有点小。"
+ },
+ "511efa74": {
+  "system": "apple-tingting",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "6f37794e": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "dfe3f852": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "5ec3ba6f": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "ea11ff11": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "1ac783ec": {
+  "system": "omnivoice-design-16",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "0759081a": {
+  "system": "omnivoice-design-32",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "0d795038": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "c8e431e7": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-16",
+  "lang": "mix",
+  "anchor": false,
+  "text": "下载完成了，文件保存在 Downloads 文件夹里。"
+ },
+ "5d5b00b0": {
+  "system": "apple-tingting",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "3466d92f": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "d4a3f4b0": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "57256f46": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "c436391a": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "de13263c": {
+  "system": "omnivoice-design-16",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "0be9303d": {
+  "system": "omnivoice-design-32",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "d78278c5": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "45c55453": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-18",
+  "lang": "mix",
+  "anchor": false,
+  "text": "Zoom 会议的链接我已经发到群里了。"
+ },
+ "96c573a7": {
+  "system": "apple-tingting",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "ca34ebd5": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "d80fb1e7": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "2da510c5": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "883f6b08": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "ab575091": {
+  "system": "omnivoice-design-16",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "18753934": {
+  "system": "omnivoice-design-32",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "5be5601f": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "0ef66683": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-19",
+  "lang": "mix",
+  "anchor": false,
+  "text": "今天 Bitcoin 的价格涨了百分之三。"
+ },
+ "ade21c22": {
+  "system": "apple-tingting",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "11852ef7": {
+  "system": "apple-binbin-enhanced",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "c4625ad0": {
+  "system": "kokoro-zf_xiaoxiao-espeak",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "5f4550ce": {
+  "system": "kokoro-zf_xiaoxiao-misaki-en",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "4660c43e": {
+  "system": "kokoro-v11-zf_001-misaki",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "45156989": {
+  "system": "omnivoice-design-16",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "c32c8990": {
+  "system": "omnivoice-design-32",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "e3fbbbad": {
+  "system": "omnivoice-clone-16",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "825ebac4": {
+  "system": "omnivoice-clone-32",
+  "item": "mix-20",
+  "lang": "mix",
+  "anchor": false,
+  "text": "记得把 Wi-Fi 密码告诉新来的同事。"
+ },
+ "aaf3c2fd": {
+  "system": "low-anchor",
+  "source_system": "apple-binbin-enhanced",
+  "item": "mix-17",
+  "lang": "mix",
+  "anchor": true,
+  "text": "这个 project 的 repo 在 GitLab 上，branch 叫 feature-login。"
+ },
+ "723488cb": {
+  "system": "low-anchor",
+  "source_system": "omnivoice-design-16",
+  "item": "mix-13",
+  "lang": "mix",
+  "anchor": true,
+  "text": "Okay, 我已经把你的 playlist 换成 lo-fi 音乐了。"
+ }
+}

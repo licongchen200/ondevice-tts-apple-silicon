@@ -15,3 +15,6 @@ experiments/refs/*.wav
 paper/*.xdv
 paper/
 agent-hub-pilot/voice-tts-comparison.html
+experiments/results/timing/**/*.wav
+listening-test/stimuli/
+listening-test/responses/

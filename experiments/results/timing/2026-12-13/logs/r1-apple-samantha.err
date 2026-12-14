@@ -1,0 +1,19 @@
+[apple-samantha] cold first call 0.958 s
+        6.41 real         1.53 user         1.61 sys
+           293027840  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               22352  page reclaims
+                2394  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 228  voluntary context switches
+              348373  involuntary context switches
+         27565261447  instructions retired
+         13042245577  cycles elapsed
+           114820200  peak memory footprint

@@ -1,0 +1,21 @@
+[kokoro-zf_xiaoxiao-espeak] load 0.25s first call 0.57s cold 0.88s
+[kokoro-zf_xiaoxiao-espeak] 20/50
+[kokoro-zf_xiaoxiao-espeak] 40/50
+      104.30 real       872.99 user         2.25 sys
+          1051066368  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               73747  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  89  voluntary context switches
+              363324  involuntary context switches
+      15386332368444  instructions retired
+       3393315490336  cycles elapsed
+          1016776336  peak memory footprint

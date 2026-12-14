@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice naturalness test</title>
+<style>
+:root {
+  --bg: #f7f6f3; --card: #ffffff; --ink: #1c1c1a; --muted: #66645e; --line: #dedbd3;
+  --accent: #2f5fb3; --accent-ink: #ffffff; --soft: #eef2fa; --warn: #9a5b00;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161614; --card: #22221f; --ink: #ecebe6; --muted: #a3a199; --line: #3a3934;
+    --accent: #7aa5f0; --accent-ink: #10131a; --soft: #262c38; --warn: #e0a656;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161614; --card: #22221f; --ink: #ecebe6; --muted: #a3a199; --line: #3a3934;
+  --accent: #7aa5f0; --accent-ink: #10131a; --soft: #262c38; --warn: #e0a656;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI",
+  "PingFang SC", "Hiragino Sans GB", sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 0 0 12px; }
+p { margin: 0 0 12px; }
+.sub { color: var(--muted); margin-bottom: 24px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+label.row { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0; cursor: pointer; }
+label.row input { margin-top: 4px; }
+fieldset { border: 0; padding: 0; margin: 0 0 16px; }
+legend { font-weight: 600; margin-bottom: 6px; }
+select, input[type=text] { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--card); color: var(--ink); width: 100%; }
+button { font: inherit; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  padding: 10px 16px; cursor: pointer; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.progress { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin: 8px 0 20px; }
+.progress > div { height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+.meta { display: flex; justify-content: space-between; color: var(--muted); font-size: .9rem; }
+.play { display: flex; align-items: center; gap: 12px; margin: 12px 0 20px; }
+.play button { min-width: 120px; }
+.scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.scale label { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 4px; border: 1px solid var(--line);
+  border-radius: 10px; cursor: pointer; text-align: center; font-size: .82rem; color: var(--muted); }
+.scale label b { font-size: 1.3rem; color: var(--ink); }
+.scale input { position: absolute; opacity: 0; pointer-events: none; }
+.scale input:checked + label, .scale label.on { border-color: var(--accent); background: var(--soft); color: var(--ink); }
+.scale.off label { opacity: .45; cursor: not-allowed; }
+.hint { color: var(--muted); font-size: .85rem; margin-top: 10px; }
+.warn { color: var(--warn); }
+.hidden { display: none; }
+kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; font-size: .8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Voice naturalness test · 语音自然度测试</h1>
+  <p class="sub">Short recordings of synthetic speech. Rate how natural each one sounds. About 15–20 minutes.</p>
+
+  <section id="intro" class="card">
+    <h2>Before you start</h2>
+    <p>This test is part of a research study comparing text-to-speech systems on a Mac. You will hear short sentences
+      in English and/or Mandarin and rate each from 1 (bad) to 5 (excellent). The systems are not named and the order
+      is random.</p>
+    <p>Participation is voluntary and anonymous: no name or e-mail is collected, you can stop at any time, and the
+      anonymous ratings may be published with the study. At the end you download a small file with your ratings and
+      send it to the researcher.</p>
+    <fieldset>
+      <legend>Your languages</legend>
+      <label for="native">Native language(s)</label>
+      <input type="text" id="native" placeholder="e.g. Mandarin, English">
+      <div class="scale-row" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px">
+        <div><label for="enflu">English</label>
+          <select id="enflu"><option value="">choose…</option><option>native</option><option>fluent</option>
+            <option>intermediate</option><option>basic</option><option>none</option></select></div>
+        <div><label for="zhflu">Mandarin 普通话</label>
+          <select id="zhflu"><option value="">choose…</option><option>native</option><option>fluent</option>
+            <option>intermediate</option><option>basic</option><option>none</option></select></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Tests to take</legend>
+      <label class="row"><input type="checkbox" name="test" value="en"> <span><b>English</b> (24 clips + 2 checks) — for native or fluent English speakers</span></label>
+      <label class="row"><input type="checkbox" name="test" value="zh"> <span><b>Mandarin 普通话</b> (27 clips + 2 checks) — 母语或流利的普通话使用者</span></label>
+      <label class="row"><input type="checkbox" name="test" value="mix"> <span><b>Mandarin with English words 中英夹杂</b> (18 clips + 2 checks) — bilingual listeners</span></label>
+    </fieldset>
+    <label class="row"><input type="checkbox" id="phones"> <span>I am wearing headphones in a quiet place. 我戴着耳机，周围安静。</span></label>
+    <label class="row"><input type="checkbox" id="consent"> <span>I have read the above and agree to take part. 我同意参加。</span></label>
+    <p id="introErr" class="warn hidden"></p>
+    <div class="actions"><button class="primary" id="start">Start</button>
+      <button id="resume" class="hidden">Resume where I left off</button></div>
+  </section>
+
+  <section id="testIntro" class="card hidden">
+    <h2 id="tiTitle"></h2>
+    <p id="tiText"></p>
+    <p id="tiText2" class="hint"></p>
+    <div class="actions"><button class="primary" id="tiGo">Begin</button></div>
+  </section>
+
+  <section id="rate" class="card hidden">
+    <div class="meta"><span id="rTest"></span><span id="rCount"></span></div>
+    <div class="progress"><div id="bar"></div></div>
+    <p id="rQuestion"><b>How natural does this voice sound?</b></p>
+    <div class="play"><button id="playBtn">▶ Play</button><span id="playNote" class="hint"></span></div>
+    <div class="scale off" id="scale" role="radiogroup" aria-label="Rating"></div>
+    <p class="hint">Listen to the end before rating. Keys: <kbd>Space</kbd> replay, <kbd>1</kbd>–<kbd>5</kbd> rate, <kbd>Enter</kbd> next.</p>
+    <div class="actions"><button class="primary" id="next" disabled>Next</button></div>
+  </section>
+
+  <section id="done" class="card hidden">
+    <h2>Thank you · 谢谢！</h2>
+    <p>Please download your ratings and send the file to the researcher. Nothing has been sent anywhere.</p>
+    <div class="actions"><button class="primary" id="dlJson">Download ratings (JSON)</button>
+      <button id="dlCsv">Download ratings (CSV)</button></div>
+    <p class="hint" id="doneNote"></p>
+    <div class="actions"><button id="restart">Start a new listener (clears this one)</button></div>
+  </section>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script src="stimuli.js"></script>
+<script>
+(function () {
+  "use strict";
+  const KEY = "tts-listening-test-v1";
+  const $ = (id) => document.getElementById(id);
+  const LABELS = [[1, "Bad", "很差"], [2, "Poor", "差"], [3, "Fair", "一般"], [4, "Good", "好"], [5, "Excellent", "很好"]];
+  const TITLES = { en: "English", zh: "Mandarin 普通话", mix: "Mandarin with English words 中英夹杂" };
+  const INTRO = {
+    en: ["Each clip is one sentence in English. Rate how natural it sounds, as if a person were speaking: "
+       + "voice quality, pronunciation, rhythm and intonation. Do not judge the content of the sentence.", ""],
+    zh: ["每段录音是一句普通话。请根据听起来像不像真人说话来打分：音质、发音、声调、节奏和语调。不要评价句子的内容。",
+       "Each clip is one Mandarin sentence. Rate how natural it sounds (voice, pronunciation, tones, rhythm, intonation)."],
+    mix: ["每段录音是一句夹有英文词语的普通话。请根据听起来像不像真人说话来打分，包括中文和英文部分的发音。",
+       "Each clip is Mandarin with some English words. Rate how natural the whole sentence sounds, including the English words."],
+  };
+
+  function rand(n) { const a = new Uint32Array(1); crypto.getRandomValues(a); return a[0] % n; }
+  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  function hex(n) { const a = new Uint8Array(n); crypto.getRandomValues(a); return Array.from(a, (b) => b.toString(16).padStart(2, "0")).join(""); }
+
+  // Latin square: in each test the listener hears every sentence once; sentence slot i comes from system (i + offset) mod k.
+  function plan(tests) {
+    const out = [], offsets = {};
+    for (const t of tests) {
+      const k = window.TESTS[t].systems, off = rand(k);
+      offsets[t] = off;
+      const list = window.STIMULI.filter((s) => s.test === t && (s.anchor !== undefined || s.sys === (s.slot + off) % k));
+      out.push({ test: t, ids: shuffle(list.map((s) => s.id)) });
+    }
+    return { blocks: out, offsets };
+  }
+
+  let st = null;
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { /* storage unavailable: no resume */ } }
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; } }
+  function show(id) { for (const s of ["intro", "testIntro", "rate", "done"]) $(s).classList.toggle("hidden", s !== id); }
+  function total() { return st.blocks.reduce((n, b) => n + b.ids.length, 0); }
+  function doneCount() { return st.ratings.length; }
+
+  // ---- intro
+  const prev = load();
+  if (prev && prev.listener && !prev.finished) $("resume").classList.remove("hidden");
+  if (prev && prev.finished) { st = prev; finish(); }
+  $("resume").onclick = () => { st = prev; route(); };
+  $("start").onclick = () => {
+    const tests = Array.from(document.querySelectorAll("input[name=test]:checked")).map((x) => x.value);
+    const err = [];
+    if (!tests.length) err.push("Choose at least one test.");
+    if (!$("consent").checked) err.push("Please tick the consent box.");
+    if (!$("phones").checked) err.push("Please use headphones in a quiet place.");
+    if (!$("enflu").value || !$("zhflu").value) err.push("Please tell us your English and Mandarin level.");
+    if (err.length) { $("introErr").textContent = err.join(" "); $("introErr").classList.remove("hidden"); return; }
+    const p = plan(tests);
+    st = { version: 1, listener: hex(6), started: new Date().toISOString(), finished: null,
+           profile: { native: $("native").value.trim(), en_fluency: $("enflu").value, zh_fluency: $("zhflu").value, headphones: true },
+           tests, offsets: p.offsets, blocks: p.blocks, block: 0, pos: 0, introSeen: {}, ratings: [],
+           userAgent: navigator.userAgent };
+    save(); route();
+  };
+
+  function route() {
+    if (st.block >= st.blocks.length) return finish();
+    const b = st.blocks[st.block];
+    if (!st.introSeen[b.test]) {
+      $("tiTitle").textContent = TITLES[b.test] + ` (${b.ids.length} clips)`;
+      $("tiText").textContent = INTRO[b.test][0];
+      $("tiText2").textContent = INTRO[b.test][1];
+      show("testIntro");
+      $("tiGo").onclick = () => { st.introSeen[b.test] = true; save(); route(); };
+      return;
+    }
+    showClip();
+  }
+
+  // ---- rating
+  const audio = $("audio");
+  let cur = null;
+  function buildScale() {
+    const sc = $("scale"); sc.innerHTML = "";
+    for (const [v, en, zh] of LABELS) {
+      const id = "r" + v;
+      const inp = document.createElement("input"); inp.type = "radio"; inp.name = "rating"; inp.value = v; inp.id = id;
+      inp.disabled = true;
+      const lab = document.createElement("label"); lab.htmlFor = id;
+      lab.innerHTML = `<b>${v}</b><span>${en}</span><span>${zh}</span>`;
+      inp.onchange = () => pick(v);
+      sc.append(inp, lab);
+    }
+  }
+  function enableScale(on) {
+    $("scale").classList.toggle("off", !on);
+    document.querySelectorAll("input[name=rating]").forEach((x) => { x.disabled = !on; });
+  }
+  function pick(v) {
+    if (!cur || !cur.heard) return;
+    cur.rating = v; cur.ratedAt = performance.now();
+    document.querySelectorAll("input[name=rating]").forEach((x) => { x.checked = Number(x.value) === v; });
+    $("next").disabled = false;
+  }
+  function play() {
+    if (!cur) return;
+    cur.plays += 1;
+    audio.currentTime = 0;
+    audio.play().catch(() => { $("playNote").textContent = "Press Play to listen."; });
+    $("playNote").textContent = "Playing…";
+  }
+  audio.addEventListener("ended", () => {
+    if (!cur) return;
+    if (!cur.heard) { cur.heard = true; cur.heardAt = performance.now(); enableScale(true); }
+    $("playNote").textContent = "You can replay it.";
+  });
+  audio.addEventListener("error", () => { $("playNote").textContent = "This clip could not be loaded (is stimuli/ present?)."; });
+  function showClip() {
+    const b = st.blocks[st.block], id = b.ids[st.pos];
+    cur = { id, plays: 0, heard: false, rating: null, shownAt: performance.now() };
+    buildScale(); enableScale(false);
+    $("next").disabled = true;
+    $("rTest").textContent = TITLES[b.test];
+    $("rCount").textContent = `${doneCount() + 1} / ${total()}`;
+    $("bar").style.width = (100 * doneCount() / total()) + "%";
+    $("rQuestion").innerHTML = b.test === "en" ? "<b>How natural does this voice sound?</b>"
+      : "<b>这段语音听起来有多自然？</b> <span class='hint'>How natural does this voice sound?</span>";
+    show("rate");
+    audio.src = "stimuli/" + id + ".wav";
+    play();
+  }
+  $("playBtn").onclick = play;
+  $("next").onclick = next;
+  function next() {
+    if (!cur || cur.rating === null) return;
+    const b = st.blocks[st.block];
+    st.ratings.push({ stimulus: cur.id, test: b.test, rating: cur.rating, order: doneCount() + 1, plays: cur.plays,
+                      rt_ms: Math.round(cur.ratedAt - cur.heardAt), at: new Date().toISOString() });
+    st.pos += 1;
+    if (st.pos >= b.ids.length) { st.block += 1; st.pos = 0; }
+    save(); audio.pause(); route();
+  }
+  document.addEventListener("keydown", (e) => {
+    if ($("rate").classList.contains("hidden")) return;
+    if (e.key === " ") { e.preventDefault(); play(); }
+    else if (/^[1-5]$/.test(e.key)) pick(Number(e.key));
+    else if (e.key === "Enter") next();
+  });
+
+  // ---- finish and download
+  function finish() {
+    if (!st.finished) { st.finished = new Date().toISOString(); save(); }
+    $("doneNote").textContent = `Listener ${st.listener} · ${st.ratings.length} ratings.`;
+    show("done");
+  }
+  function download(name, text, type) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type }));
+    a.download = name; document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  }
+  function csv() {
+    const q = (v) => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+    const head = ["listener", "test", "stimulus", "rating", "order", "plays", "rt_ms", "native", "en_fluency", "zh_fluency", "headphones", "started", "finished"];
+    const rows = st.ratings.map((r) => [st.listener, r.test, r.stimulus, r.rating, r.order, r.plays, r.rt_ms, st.profile.native,
+      st.profile.en_fluency, st.profile.zh_fluency, st.profile.headphones, st.started, st.finished].map(q).join(","));
+    return [head.join(","), ...rows].join("\n") + "\n";
+  }
+  $("dlJson").onclick = () => download(`ratings-${st.listener}.json`, JSON.stringify(st, null, 1), "application/json");
+  $("dlCsv").onclick = () => download(`ratings-${st.listener}.csv`, csv(), "text/csv");
+  $("restart").onclick = () => {
+    if (!confirm("Clear this listener's ratings from this browser? Download them first.")) return;
+    try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ }
+    location.reload();
+  };
+
+  if (!window.STIMULI || !window.TESTS) {
+    $("introErr").textContent = "stimuli.js is missing: run make_stimuli.py first.";
+    $("introErr").classList.remove("hidden");
+    $("start").disabled = true;
+  }
+})();
+</script>
+</body>
+</html>

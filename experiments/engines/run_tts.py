@@ -26,6 +26,7 @@ import soundfile as sf
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 KOKORO_DIR = Path(os.environ.get("KOKORO_DIR", Path.home() / "git/projects/jobhunt/.local/voice"))   # existing kokoro-v1.0 files (no second copy)
+KOKORO_ZH_DIR = Path(os.environ.get("KOKORO_ZH_DIR", Path.home() / "git/projects/agent-hub/voice/models"))  # kokoro-v1.1-zh files (Agent Hub's copy)
 FIXED_REFS = json.loads((ROOT / "refs" / "fixed_refs.json").read_text()) if (ROOT / "refs" / "fixed_refs.json").exists() else {}
 
 ap = argparse.ArgumentParser()
@@ -96,6 +97,29 @@ class Kokoro:
         return np.asarray(x, np.float32), sr
 
 
+class KokoroZH:
+    """Kokoro-82M v1.1-zh (kokoro-onnx 0.6.1, CPU) with misaki's v1.1 Mandarin front end, as Agent Hub uses it.
+    English words in code-switched text go through misaki's en_callable hook, here eSpeak en-us (Kokoro's English
+    front end). Speed follows the model author's length curve (samples/make_zh.py in hexgrad/Kokoro-82M-v1.1-zh)."""
+
+    def __init__(self, voice: str):
+        from kokoro_onnx import Kokoro as K
+        from misaki import zh
+        self.k = K(str(KOKORO_ZH_DIR / "kokoro-v1.1-zh.onnx"), str(KOKORO_ZH_DIR / "voices-v1.1-zh.bin"))
+        self.g2p = zh.ZHG2P(version="1.1", en_callable=lambda t: self.k.tokenizer.phonemize(t, "en-us"))
+        self.voice = voice
+        self.desc = f"Kokoro-82M v1.1-zh / kokoro-onnx 0.6.1 / {voice} / g2p=misaki-1.1+en_callable"
+
+    @staticmethod
+    def speed(n: int) -> float:
+        return 1.1 * (1.0 if n <= 83 else (1 - (n - 83) / 500 if n < 183 else 0.8))
+
+    def __call__(self, it):
+        ph, _ = self.g2p(it["text"]) if it["lang"] != "en" else (self.k.tokenizer.phonemize(it["text"], "en-us"), None)
+        x, sr = self.k.create(ph, voice=self.voice, speed=self.speed(len(ph)), is_phonemes=True)
+        return np.asarray(x, np.float32), sr
+
+
 class OmniVoice:
     """OmniVoice 0.2.1 (PyTorch 2.8, MPS, fp16). mode: design (instruct) | clone (per-item or fixed reference)."""
 
@@ -139,6 +163,8 @@ def build(name: str):
         return Kokoro("zf_xiaoxiao", "misaki")
     if name == "kokoro-zf_xiaoxiao-misaki-en":
         return Kokoro("zf_xiaoxiao", "misaki-en")
+    if name == "kokoro-v11-zf_001-misaki":
+        return KokoroZH("zf_001")
     if name.startswith("omnivoice-"):
         _, mode, steps = name.split("-")
         return OmniVoice(mode, int(steps))

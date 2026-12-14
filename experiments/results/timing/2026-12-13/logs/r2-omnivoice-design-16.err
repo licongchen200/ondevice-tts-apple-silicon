@@ -1,0 +1,26 @@
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 7437.72it/s]
+Loading weights:   0%|          | 0/313 [00:00<?, ?it/s]Loading weights:  31%|███       | 96/313 [00:00<00:00, 954.42it/s]Loading weights:  61%|██████▏   | 192/313 [00:00<00:00, 938.80it/s]Loading weights: 100%|██████████| 313/313 [00:00<00:00, 1047.02it/s]
+Loading weights:   0%|          | 0/527 [00:00<?, ?it/s]Loading weights: 100%|██████████| 527/527 [00:00<00:00, 32785.98it/s]
+[omnivoice-design-16] load 2.36s first call 0.79s cold 3.20s
+[omnivoice-design-16] 20/80
+[omnivoice-design-16] 40/80
+[omnivoice-design-16] 60/80
+[omnivoice-design-16] 80/80
+      258.54 real       164.28 user         8.17 sys
+          4543217664  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              529960  page reclaims
+                 108  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  14  messages sent
+                  35  messages received
+                   0  signals received
+                 346  voluntary context switches
+              934152  involuntary context switches
+       2677140830475  instructions retired
+        699001777826  cycles elapsed
+          7069539240  peak memory footprint

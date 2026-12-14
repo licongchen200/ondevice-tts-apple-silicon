@@ -24,10 +24,12 @@ LABEL = {
     "apple-simone-neural": "Apple Simone (neural)",
     "apple-siri-nora": "Apple Nora (Siri natural)",
     "apple-tingting": "Apple Tingting (compact)",
+    "apple-binbin-enhanced": "Apple Binbin (enhanced)",
     "kokoro-af_heart": "Kokoro af\\_heart",
     "kokoro-zf_xiaoxiao-espeak": "Kokoro zf\\_xiaoxiao (eSpeak)",
     "kokoro-zf_xiaoxiao-misaki": "Kokoro zf\\_xiaoxiao (misaki)",
     "kokoro-zf_xiaoxiao-misaki-en": "Kokoro zf\\_xiaoxiao (misaki+en)",
+    "kokoro-v11-zf_001-misaki": "Kokoro v1.1-zh zf\\_001 (misaki)",
     "omnivoice-design-16": "OmniVoice design, NFE 16",
     "omnivoice-design-32": "OmniVoice design, NFE 32",
     "omnivoice-clone-16": "OmniVoice clone, NFE 16",
@@ -62,20 +64,50 @@ items = {b: pd.DataFrame([json.loads(l) for l in (ROOT / f"items/{n}").read_text
 summary: dict = {}
 
 # ------------------------------------------------------------------------------------------------ latency (B2)
-raw = load("raw", "b2").merge(items["b2"][["id", "lang", "cat", "text"]], on="id")
+# Timing comes from ONE session (run_timing.sh): every system back to back, ROUNDS passes x REPS runs per utterance.
+# The latest results/timing/<session>/ is used (or TIMING_SESSION=<name>). Runs of all rounds are pooled per utterance.
+import os  # noqa: E402
+TIMING = ROOT / "results/timing"
+SESSION = TIMING / os.environ["TIMING_SESSION"] if os.environ.get("TIMING_SESSION") else sorted(
+    d for d in TIMING.iterdir() if d.is_dir() and (d / "session.txt").exists())[-1]
+rounds = []
+for rd in sorted(SESSION.glob("r[0-9]*")):
+    for fj in sorted(rd.glob("*.jsonl")):
+        for l in fj.read_text().splitlines():
+            if l.strip():
+                rounds.append({**json.loads(l), "round": int(rd.name[1:])})
+rounds = pd.DataFrame(rounds)
+agg = {"ttfa_s": lambda v: sum(v, []), "total_s": lambda v: sum(v, []), "cpu_s": lambda v: sum(v, []),
+       "audio_s": "first", "cold_s": lambda v: list(v), "round": "nunique"}
+for col in ("peak_rss_mb", "mps_driver_mb"):
+    if col in rounds:
+        agg[col] = "max"
+raw = rounds.groupby(["system", "id"], as_index=False).agg(agg).merge(items["b2"][["id", "lang", "cat", "text"]], on="id")
 raw["ttfa_med"] = raw["ttfa_s"].apply(np.median)
 raw["total_med"] = raw["total_s"].apply(np.median)
 raw["rtf"] = raw["total_med"] / raw["audio_s"]
 raw["cpu_med"] = raw["cpu_s"].apply(np.median)
+raw["cv"] = raw["total_s"].apply(lambda v: np.std(v) / np.mean(v) if np.mean(v) > 0 else np.nan)
+rounds["ttfa_med"] = rounds["ttfa_s"].apply(np.median)
+LOADS = pd.read_csv(SESSION / "load.tsv", sep="\t", names=["time", "what", "when", "load1"])
+summary["timing_session"] = {"session": SESSION.name, "info": (SESSION / "session.txt").read_text().strip().splitlines(),
+                             "load1_median": float(LOADS.load1.median()), "load1_min": float(LOADS.load1.min()),
+                             "load1_max": float(LOADS.load1.max()), "load1_first": float(LOADS.load1.iloc[0]),
+                             "load1_last": float(LOADS.load1.iloc[-1]), "n_runs_per_utterance": int(raw.ttfa_s.apply(len).median())}
 lat_rows = []
 for s in [x for x in ORDER if x in set(raw.system)]:
     d = raw[raw.system == s]
+    per_round = rounds[rounds.system == s].groupby("round").ttfa_med.median()
     r = {"system": s,
-         "ttfa_ms_med": 1000 * d.ttfa_med.median(), "ttfa_ms_p90": 1000 * d.ttfa_med.quantile(0.9),
+         "ttfa_ms_med": 1000 * d.ttfa_med.median(), "ttfa_ms_p10": 1000 * d.ttfa_med.quantile(0.1),
+         "ttfa_ms_p90": 1000 * d.ttfa_med.quantile(0.9),
+         "round_ttfa_ms": [1000 * float(v) for v in per_round],
+         "round_spread_pct": 100 * float((per_round.max() - per_round.min()) / per_round.median()) if len(per_round) > 1 else np.nan,
+         "run_cv_pct": 100 * float(d.cv.median()),
          "total_ms_med": 1000 * d.total_med.median(),
          "rtf_med": d.rtf.median(), "rtf_p90": d.rtf.quantile(0.9),
          "cpu_over_audio": (d.cpu_med / d.audio_s).median(),
-         "cold_s": float(d.cold_s.iloc[0]),
+         "cold_s": float(np.median(d.cold_s.iloc[0])), "cold_s_rounds": [float(v) for v in d.cold_s.iloc[0]],
          "peak_rss_gb": float(d.peak_rss_mb.max()) / 1000 if "peak_rss_mb" in d and d.peak_rss_mb.notna().any() else np.nan,
          "mps_gb": float(d.mps_driver_mb.max()) / 1000 if "mps_driver_mb" in d and d.mps_driver_mb.notna().any() else np.nan,
          "n": len(d)}
@@ -86,7 +118,7 @@ for s in [x for x in ORDER if x in set(raw.system)]:
     lat_rows.append(r)
 lat = pd.DataFrame(lat_rows)
 APPLE_MEM = {}   # MB, peak of the speech audio-unit extension (tools/apple_service_mem.sh)
-for line in (ROOT / "results/apple_service_mem.tsv").read_text().splitlines():
+for line in (SESSION / "apple_service_mem.tsv").read_text().splitlines():
     tag, proc, before, peak = line.split("\t")
     if int(peak) > int(before):                  # the extension that actually did the work
         APPLE_MEM[tag] = int(peak)
@@ -101,21 +133,26 @@ def f(x, nd=0, pct=False):
 
 
 with open(TAB / "latency.tex", "w") as fo:
-    fo.write("\\begin{table*}[t]\n\\centering\n\\caption{Efficiency on the assistant corpus (B2; medians over utterances of the per-utterance median of 3 runs). "
+    ts = summary["timing_session"]
+    fo.write("\\begin{table*}[t]\n\\centering\n\\caption{Efficiency on the assistant corpus (B2), all systems timed in one session, back to back "
+             f"({ts['n_runs_per_utterance']} runs per utterance: two passes over all systems, three runs each; background load in \\S\\ref{{sec:res_eff}}). "
+             "Medians over utterances of the per-utterance median; p10--p90: 10th--90th percentile of TTFA over utterances. "
              "TTFA: time to first audio (streaming only for Apple). RTF: synthesis time / audio duration. "
              "CPU/audio: process CPU-seconds per second of audio (not measured for Apple, whose synthesis runs out of process). Fixed: intercept of a linear fit of synthesis time on audio duration. "
              "Cold: Kokoro and OmniVoice from process creation to first audio (imports, model load, first call); Apple from the first request to its completion (service launch and voice load). "
              "RSS: peak resident memory of the synthesis process; $^\\ast$Apple: peak of the speech audio-unit extension (MauiAUSP or SiriAUSP). "
-             "Metal: peak Metal driver allocation (unified memory; may overlap with RSS).}\n"
-             "\\label{tab:latency}\n\\footnotesize\n\\begin{tabular}{@{}lrrrrrrrrr@{}}\n\\toprule\n"
-             "System & TTFA ms & TTFA p90 & RTF & RTF p90 & CPU/audio & Fixed ms & Cold s & RSS GB & Metal GB \\\\\n\\midrule\n")
+             "Metal: peak Metal driver allocation (unified memory; may overlap with RSS). "
+             "CV: median coefficient of variation of synthesis time over an utterance's runs. "
+             "$\\Delta$: difference between the two passes' median TTFA, relative to the overall median.}\n"
+             "\\label{tab:latency}\n\\footnotesize\n\\setlength{\\tabcolsep}{4pt}\n\\begin{tabular}{@{}lrrrrrrrrrrr@{}}\n\\toprule\n"
+             "System & TTFA ms & p10--p90 & RTF & RTF p90 & CPU/audio & Fixed ms & Cold s & RSS GB & Metal GB & CV \\% & $\\Delta$ \\% \\\\\n\\midrule\n")
     for r in lat.itertuples():
         apple = r.system.startswith("apple")
         mem = f"{APPLE_MEM[r.system] / 1000:.2f}$^\\ast$" if apple else f(r.peak_rss_gb, 2)
         metal = f(r.mps_gb, 1)
         cpu = "--" if apple else f(r.cpu_over_audio, 2)
-        fo.write(f"{LABEL[r.system]} & {f(r.ttfa_ms_med)} & {f(r.ttfa_ms_p90)} & {f(r.rtf_med, 3)} & {f(r.rtf_p90, 3)} & "
-                 f"{cpu} & {f(r.intercept_ms)} & {f(r.cold_s, 1)} & {mem} & {metal} \\\\\n")
+        fo.write(f"{LABEL[r.system]} & {f(r.ttfa_ms_med)} & {f(r.ttfa_ms_p10)}--{f(r.ttfa_ms_p90)} & {f(r.rtf_med, 3)} & {f(r.rtf_p90, 3)} & "
+                 f"{cpu} & {f(r.intercept_ms)} & {f(r.cold_s, 1)} & {mem} & {metal} & {f(r.run_cv_pct, 1)} & {f(r.round_spread_pct, 1)} \\\\\n")
     fo.write("\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
 
 # ------------------------------------------------------------------------------------------------ quality
@@ -232,8 +269,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 COL = {"apple": "#257de0", "kokoro": "#f47230", "omnivoice": "#00b894", "human": "#666666"}   # validated slots 1-3
-MARK = {"apple-samantha": "o", "apple-simone-neural": "s", "apple-siri-nora": "D", "apple-tingting": "v",
-        "kokoro-af_heart": "o", "kokoro-zf_xiaoxiao-espeak": "v", "kokoro-zf_xiaoxiao-misaki": "s", "kokoro-zf_xiaoxiao-misaki-en": "D",
+MARK = {"apple-samantha": "o", "apple-simone-neural": "s", "apple-siri-nora": "D", "apple-tingting": "v", "apple-binbin-enhanced": "^",
+        "kokoro-af_heart": "o", "kokoro-zf_xiaoxiao-espeak": "v", "kokoro-zf_xiaoxiao-misaki": "s", "kokoro-zf_xiaoxiao-misaki-en": "D", "kokoro-v11-zf_001-misaki": "^",
         "omnivoice-design-16": "o", "omnivoice-design-32": "s", "omnivoice-clone-16": "^", "omnivoice-clone-32": "D"}
 plt.rcParams.update({"font.size": 8, "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#999999",
                      "axes.labelcolor": "#191919", "xtick.color": "#666666", "ytick.color": "#666666", "axes.grid": True,

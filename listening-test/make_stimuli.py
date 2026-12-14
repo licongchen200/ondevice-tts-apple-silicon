@@ -1,0 +1,91 @@
+"""Build the blind listening-test stimuli from the released B2 audio (experiments/results/raw/b2).
+
+    experiments/.venv/bin/python listening-test/make_stimuli.py
+
+Writes:
+  listening-test/stimuli/<random id>.wav   loudness-normalised to -23 LUFS (EBU R128, ffmpeg loudnorm, two passes),
+                                           24 kHz mono 16-bit, so level and sample rate give nothing away
+  listening-test/stimuli.js                the page's stimulus list (ids, test, sentence slot; no system names)
+  listening-test/key.json                  id -> system, item id, language, anchor flag (for mos.py; the page never loads it)
+
+Design (see PLAN.md): three naturalness tests (English, Mandarin, Mandarin-English code-switching). In each test every
+listener hears every sentence once, from one system, assigned by a Latin square with a random offset per listener, so
+each system is heard equally often and no sentence is repeated. Two low anchors per test (a clip low-passed at 3.5 kHz)
+screen inattentive listeners. Seeded, so re-running gives the same ids.
+"""
+from __future__ import annotations
+
+import json
+import random
+import subprocess
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+RAW = HERE.parent / "experiments/results/raw/b2"
+ITEMS = HERE.parent / "experiments/items/b2_assistant.jsonl"
+OUT = HERE / "stimuli"
+RNG = random.Random(20261213)
+
+TESTS = {
+    "en": ["apple-samantha", "apple-simone-neural", "apple-siri-nora", "kokoro-af_heart",
+           "omnivoice-design-16", "omnivoice-design-32", "omnivoice-clone-16", "omnivoice-clone-32"],
+    "zh": ["apple-tingting", "apple-binbin-enhanced", "kokoro-zf_xiaoxiao-espeak", "kokoro-zf_xiaoxiao-misaki",
+           "kokoro-v11-zf_001-misaki", "omnivoice-design-16", "omnivoice-design-32", "omnivoice-clone-16",
+           "omnivoice-clone-32"],
+    "mix": ["apple-tingting", "apple-binbin-enhanced", "kokoro-zf_xiaoxiao-espeak", "kokoro-zf_xiaoxiao-misaki-en",
+            "kokoro-v11-zf_001-misaki", "omnivoice-design-16", "omnivoice-design-32", "omnivoice-clone-16",
+            "omnivoice-clone-32"],
+}
+SENTENCES_PER_SYSTEM = {"en": 3, "zh": 3, "mix": 2}   # 24, 27 and 18 sentences per listener
+ANCHORS = 2
+
+
+def norm(src: Path, dst: Path, lowpass: bool = False) -> None:
+    """Two-pass EBU R128 loudness normalisation to -23 LUFS / -2 dBTP, resampled to 24 kHz mono."""
+    pre = "lowpass=f=3500:poles=2,lowpass=f=3500:poles=2," if lowpass else ""
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(src), "-af",
+                        pre + "loudnorm=I=-23:TP=-2:LRA=11:print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True, check=True)
+    i = p.stderr.rindex("{")
+    m = json.loads(p.stderr[i: p.stderr.index("}", i) + 1])
+    af = (pre + f"loudnorm=I=-23:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+          f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(src), "-af", af, "-ar", "24000",
+                    "-ac", "1", "-c:a", "pcm_s16le", str(dst)], check=True)
+
+
+def main() -> None:
+    items = [json.loads(line) for line in ITEMS.read_text().splitlines() if line.strip()]
+    OUT.mkdir(exist_ok=True)
+    for old in OUT.glob("*.wav"):
+        old.unlink()
+    stimuli, key = [], {}
+    for test, systems in TESTS.items():
+        pool = [it for it in items if it["lang"] == test]
+        n = len(systems) * SENTENCES_PER_SYSTEM[test]
+        chosen = sorted(RNG.sample(pool, n), key=lambda it: it["id"])
+        for slot, it in enumerate(chosen):
+            for s in systems:
+                sid = f"{RNG.getrandbits(32):08x}"
+                norm(RAW / s / f"{it['id']}.wav", OUT / f"{sid}.wav")
+                stimuli.append({"id": sid, "test": test, "slot": slot, "sys": systems.index(s)})
+                key[sid] = {"system": s, "item": it["id"], "lang": test, "anchor": False, "text": it["text"]}
+        # low anchors: sentences not in the main set, systems chosen at random
+        for a, it in enumerate(RNG.sample([it for it in pool if it not in chosen] or pool, ANCHORS)):
+            s = RNG.choice(systems)
+            sid = f"{RNG.getrandbits(32):08x}"
+            norm(RAW / s / f"{it['id']}.wav", OUT / f"{sid}.wav", lowpass=True)
+            stimuli.append({"id": sid, "test": test, "anchor": a})
+            key[sid] = {"system": "low-anchor", "source_system": s, "item": it["id"], "lang": test, "anchor": True,
+                        "text": it["text"]}
+        print(f"{test}: {n} sentences x {len(systems)} systems + {ANCHORS} anchors", flush=True)
+    meta = {test: {"systems": len(s), "sentences": len(s) * SENTENCES_PER_SYSTEM[test], "anchors": ANCHORS}
+            for test, s in TESTS.items()}
+    (HERE / "stimuli.js").write_text("// generated by make_stimuli.py; system names are in key.json, not here\n"
+                                     f"window.TESTS = {json.dumps(meta)};\nwindow.STIMULI = {json.dumps(stimuli)};\n")
+    (HERE / "key.json").write_text(json.dumps(key, ensure_ascii=False, indent=1))
+    print(f"{len(stimuli)} clips in {OUT}")
+
+
+if __name__ == "__main__":
+    main()
